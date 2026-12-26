@@ -1,100 +1,12 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14532d">
-  <meta name="description" content="Odia Learning Bridge helps Class 6 students understand school concepts in Odia and English.">
-  <title>Odia Learning Bridge | Class 6</title>
-  <link rel="stylesheet" href="assets/styles.css">
-</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b35"><title>URS Adarsh Learning Bridge | Class 6</title><link rel="stylesheet" href="assets/styles.css"></head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="Odia Learning Bridge home">
-      <span class="brand-mark">ଓ</span>
-      <span><strong>Odia Learning Bridge</strong><small>Understand in Odia · Learn in English</small></span>
-    </a>
-    <button id="menuToggle" class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav id="mainNav" class="main-nav">
-      <a href="#subjects">Subjects</a>
-      <a href="#how-it-works">How it works</a>
-      <a href="#progress">My progress</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">FREE BILINGUAL LEARNING · CLASS 6</p>
-        <h1>Learn every concept.<br><span>In two languages.</span></h1>
-        <p class="hero-lead">Understand school topics through simple English, natural Odia, everyday examples and practice questions.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#subjects">Start learning <span aria-hidden="true">→</span></a>
-          <a class="button button-light" href="#how-it-works">How it works</a>
-        </div>
-        <div class="hero-proof"><span>✓ No login</span><span>✓ Free to use</span><span>✓ Mobile friendly</span></div>
-      </div>
-      <div class="hero-art" aria-label="Learning illustration">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="book-card"><span class="book-emoji">📚</span><b>Learn</b><small>ଶିଖିବା</small></div>
-        <div class="float-card float-top">A + B = ?</div>
-        <div class="float-card float-bottom">ପ୍ରଶ୍ନ · ଉତ୍ତର</div>
-      </div>
-    </section>
-
-    <section class="quick-stats" aria-label="Website features">
-      <div><strong id="lessonCount">0</strong><span>Learning units</span></div>
-      <div><strong>2</strong><span>Languages together</span></div>
-      <div><strong>5</strong><span>Subject areas</span></div>
-      <div><strong>100%</strong><span>Free learning</span></div>
-    </section>
-
-    <section id="subjects" class="section">
-      <div class="section-heading">
-        <div><p class="eyebrow">CHOOSE YOUR SUBJECT</p><h2>What would you like to learn?</h2><p class="muted">Select a subject to explore its lessons.</p></div>
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search lessons or topics…" aria-label="Search lessons"></label>
-      </div>
-      <div id="subjectGrid" class="subject-grid"></div>
-      <div id="lessonArea" class="lesson-area" hidden>
-        <div class="lesson-toolbar">
-          <button id="backToSubjects" class="text-button">← All subjects</button>
-          <span id="subjectLabel" class="subject-pill"></span>
-        </div>
-        <div id="lessonList" class="lesson-list"></div>
-      </div>
-      <div id="searchResults" class="search-results" hidden></div>
-    </section>
-
-    <section id="how-it-works" class="section how-section">
-      <div class="section-heading"><div><p class="eyebrow">A SIMPLE LEARNING METHOD</p><h2>Understand first. Then practise.</h2></div></div>
-      <div class="method-grid">
-        <article class="method-card"><span>01</span><div class="method-icon">🌐</div><h3>English + Odia</h3><p>Read both explanations together and connect new English terms with familiar Odia meanings.</p></article>
-        <article class="method-card"><span>02</span><div class="method-icon">🏡</div><h3>Everyday examples</h3><p>Relate ideas to things students see at home, at school and in their neighbourhood.</p></article>
-        <article class="method-card"><span>03</span><div class="method-icon">🧪</div><h3>Try it yourself</h3><p>Use safe activities to observe, calculate, discuss and build understanding.</p></article>
-        <article class="method-card"><span>04</span><div class="method-icon">✍️</div><h3>Exam preparation</h3><p>Revise key points and check your understanding with questions and quizzes.</p></article>
-      </div>
-    </section>
-
-    <section id="progress" class="section progress-section">
-      <div class="progress-panel">
-        <div><p class="eyebrow">YOUR LEARNING JOURNEY</p><h2>Keep moving forward.</h2><p class="muted">Your completed lessons are saved in this browser on this device. No account is needed.</p></div>
-        <div class="progress-number"><strong id="completedCount">0</strong><span>lessons completed</span><div class="progress-track"><i id="progressBar"></i></div><small id="progressText">Start your first lesson today.</small></div>
-      </div>
-    </section>
-
-    <section class="notice section">
-      <strong>Learning-content note</strong>
-      <p>This is an independent learning aid, not an official Odisha Adarsha Vidyalaya or CBSE publication. The starter lessons explain foundational concepts. Always compare chapter names, sequence and prescribed content with the textbook edition used by your school.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer"><div class="footer-brand"><span class="brand-mark">ଓ</span><strong>Odia Learning Bridge</strong></div><p>Understand in Odia. Learn in English. Apply in real life.</p><small>Free educational project · Built for learners in Odisha</small></footer>
-
-  <dialog id="lessonDialog" class="lesson-dialog">
-    <div class="dialog-top"><span id="dialogSubject" class="subject-pill"></span><button id="closeDialog" class="close-button" aria-label="Close lesson">✕</button></div>
-    <div id="dialogContent" class="dialog-content"></div>
-  </dialog>
-  <script src="data/lessons.js"></script>
-  <script src="assets/app.js"></script>
-</body>
-</html>
+<header><a class="brand" href="#"><b class="logo">A</b><span><strong>URS Adarsh Learning Bridge</strong><small>Learn in English. Understand in Odia.</small></span></a><label>Language <select id="language"><option value="both">English + Odia</option><option value="en">English</option><option value="or">ଓଡ଼ିଆ</option></select></label></header>
+<section class="hero"><div><p class="eyebrow">CLASS 6 • LEARNING HUB</p><h1>Learn with confidence.<br><em>Grow every day.</em></h1><p>Explore concepts, examples and practice activities in English and Odia.</p><span class="pill">8 subjects</span><span class="pill">Concept lessons</span><span class="pill">Practice quizzes</span></div><div class="art">📚<span>✦</span></div></section>
+<main><section class="intro"><div><p class="eyebrow dark">YOUR CLASSROOM</p><h2>Choose a subject</h2><p class="muted">Start with a subject, then open a concept lesson.</p></div><div class="progress"><small>YOUR LEARNING PROGRESS</small><b id="progress">0 / 0</b><div class="track"><i id="bar"></i></div><small id="caption">Complete a lesson to begin.</small></div></section>
+<div class="tools"><input id="search" placeholder="Search subjects, chapters or concepts…"><button id="all">Show all subjects</button></div><section id="subjects" class="grid"></section>
+<section id="lessons" class="panel hidden"><div class="panelhead"><div><p class="eyebrow dark" id="subheading"></p><h2 id="subname"></h2><p id="subdesc" class="muted"></p></div><button id="close">×</button></div><div id="lessonlist" class="lessonlist"></div></section>
+<section id="reader" class="panel hidden"><button id="back">← Back to lessons</button><p class="eyebrow dark" id="topic"></p><h2 id="title"></h2><div id="explanations" class="twocol"></div><article class="callout"><h3>🌱 Everyday example / ଦୈନନ୍ଦିନ ଉଦାହରଣ</h3><p id="example"></p></article><article class="callout yellow"><h3>Remember / ମନେ ରଖନ୍ତୁ</h3><p id="key"></p></article><article class="quiz"><p class="eyebrow dark">QUICK CHECK</p><h3>Test your understanding</h3><p id="question"></p><div id="options"></div><p id="feedback" aria-live="polite"></p></article><button id="complete" class="primary">Mark lesson complete ✓</button></section>
+<aside><b>Curriculum alignment note</b><p>This is an original study aid with a provisional Class 6 topic map, not an official OAVS publication. Verify chapter names and sequence against the current OAVS 2026–27 syllabus and the textbooks prescribed by the school.</p><p><a href="https://oav.edu.in/oavs-guidelines.php?GROUP_CODE=OAVS&type=" target="_blank" rel="noopener">Official OAVS syllabus page</a> · <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">NCERT textbook portal</a> · <a href="https://scert.odisha.gov.in/departments/curriculum-textbook/" target="_blank" rel="noopener">SCERT Odisha</a></p></aside></main>
+<footer><b>URS Adarsh Learning Bridge</b><span>Made for curious learners • Class 6</span></footer><script src="data/lessons.js"></script>
+<script src="data/science.js"></script><script src="assets/app.js"></script></body></html>

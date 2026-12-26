@@ -1,101 +1,756 @@
+
 (() => {
-  const lessons = window.LESSONS || [];
-  const subjects = [
-    {name:"Mathematics",odia:"ଗଣିତ",icon:"➗",color:"#e9f3ff",desc:"Numbers, shapes and problem solving"},
-    {name:"Science",odia:"ବିଜ୍ଞାନ",icon:"🔬",color:"#e9f8ef",desc:"Explore the world around you"},
-    {name:"Social Science",odia:"ସାମାଜିକ ବିଜ୍ଞାନ",icon:"🌏",color:"#fff4e5",desc:"People, places and society"},
-    {name:"English",odia:"ଇଂରାଜୀ",icon:"🔤",color:"#f2edff",desc:"Language, reading and grammar"},
-    {name:"Odia",odia:"ଓଡ଼ିଆ",icon:"ଓ",color:"#fff0f0",desc:"ଭାଷା, ପଠନ ଓ ଲେଖନ"}
-  ];
+  "use strict";
+
+  // ==================================================
+  // 1. INITIAL DATA
+  // ==================================================
+
+  const D = window.LEARNING_DATA;
   const $ = id => document.getElementById(id);
-  const storageKey = "olb-class6-completed-v1";
-  let completed = loadCompleted();
-  let currentSubject = null;
 
-  function loadCompleted(){ try{return JSON.parse(localStorage.getItem(storageKey)||"[]")}catch(e){return []} }
-  function saveCompleted(){ localStorage.setItem(storageKey,JSON.stringify(completed)); renderProgress(); }
-  function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+  if (!D || !Array.isArray(D.subjects)) {
+    console.error("LEARNING_DATA not found. Check data/lessons.js.");
+    return;
+  }
 
-  function renderSubjects(){
-    $("subjectGrid").innerHTML = subjects.map(s=>{
-      const count=lessons.filter(l=>l.subject===s.name).length;
-      return `<button class="subject-card" data-subject="${esc(s.name)}" style="background:linear-gradient(145deg,${s.color},#fff)">
-        <span class="subject-icon">${s.icon}</span><strong>${esc(s.name)}</strong><small>${esc(s.odia)}</small>
-        <span class="unit-count">${count} learning units →</span></button>`;
-    }).join("");
-    $("lessonCount").textContent=lessons.length;
-    document.querySelectorAll("[data-subject]").forEach(b=>b.addEventListener("click",()=>showSubject(b.dataset.subject)));
+  let subject = null;
+  let lesson = null;
+  let lang = $("language")?.value || "both";
+
+  const done = new Set(
+    JSON.parse(localStorage.getItem("ursClass6Done") || "[]")
+  );
+
+  // ==================================================
+  // 2. COMMON HELPERS
+  // ==================================================
+
+  const esc = value =>
+    String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    }[char]));
+
+  const nl = value =>
+    esc(value).replace(/\n/g, "<br>");
+
+  function languageText(en, or) {
+    if (lang === "en") return en || "";
+    if (lang === "or") return or || "";
+
+    return [
+      en || "",
+      or || ""
+    ].filter(Boolean).join("\n\n");
   }
-  function showSubject(name){
-    currentSubject=name;
-    $("subjectGrid").hidden=true;$("searchResults").hidden=true;$("lessonArea").hidden=false;
-    const sub=subjects.find(s=>s.name===name);
-    $("subjectLabel").textContent=`${sub.icon} ${name} · ${sub.odia}`;
-    const items=lessons.filter(l=>l.subject===name);
-    $("lessonList").innerHTML=items.length?items.map(l=>lessonCard(l)).join(""):`<div class="empty-state">Lessons for this subject are being prepared. New units can be added in data/lessons.js.</div>`;
-    bindLessonCards();
+
+  function languageHTML(en, or) {
+    return nl(languageText(en, or));
   }
-  function lessonCard(l){
-    return `<button class="lesson-item" data-lesson="${esc(l.id)}"><span><strong>${esc(l.title)}</strong><small class="odia">${esc(l.odiaTitle)} · ${esc(l.duration)}</small><small>${esc(l.level)} ${completed.includes(l.id)?" · ✓ Completed":""}</small></span><span class="lesson-arrow">→</span></button>`;
-  }
-  function bindLessonCards(){document.querySelectorAll("[data-lesson]").forEach(b=>b.addEventListener("click",()=>openLesson(b.dataset.lesson)));}
-  function renderSearch(){
-    const q=$("searchInput").value.trim().toLowerCase();
-    if(!q){$("searchResults").hidden=true;if(currentSubject===null)$("subjectGrid").hidden=false;return;}
-    $("lessonArea").hidden=true;$("subjectGrid").hidden=true;$("searchResults").hidden=false;
-    const found=lessons.filter(l=>[l.title,l.odiaTitle,l.subject,...l.tags].join(" ").toLowerCase().includes(q));
-    $("searchResults").innerHTML=`<h3>Search results (${found.length})</h3>`+(found.length?`<div class="lesson-list">${found.map(lessonCard).join("")}</div>`:`<div class="empty-state">No matching lessons. Try a subject or a different keyword.</div>`);
-    bindLessonCards();
-  }
-  function bilingualBlock(title,en,or){
-    return `<section class="learning-block"><h3>${esc(title)}</h3><div class="bilingual"><div class="language-panel"><span class="language-label">English</span><p>${esc(en)}</p></div><div class="language-panel"><span class="language-label">ଓଡ଼ିଆ</span><p class="odia">${esc(or)}</p></div></div></section>`;
-  }
-  function openLesson(id){
-    const l=lessons.find(x=>x.id===id);if(!l)return;
-    $("dialogSubject").textContent=l.subject;
-    const terms=l.terms.map(t=>`<tr><td><b>${esc(t[0])}</b></td><td class="odia">${esc(t[1])}</td></tr>`).join("");
-    const questions=l.questions.map((q,i)=>`<div class="quiz-question" data-question="${i}"><h4>${i+1}. ${esc(q.q)}<br><span class="odia">${esc(q.qo)}</span></h4>${q.options.map((o,j)=>`<label class="quiz-option"><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join("")}<div class="quiz-feedback" id="feedback${i}" aria-live="polite"></div></div>`).join("");
-    $("dialogContent").innerHTML=`
-      <p class="eyebrow">${esc(l.subject.toUpperCase())} · ${esc(l.duration)} · ${esc(l.level.toUpperCase())}</p>
-      <h2>${esc(l.title)}</h2><p class="lesson-subtitle odia">${esc(l.odiaTitle)}</p>
-      ${bilingualBlock("1. Understand the concept · ଧାରଣା ବୁଝ",l.concept_en,l.concept_or)}
-      <section class="learning-block"><h3>2. Important words · ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଶବ୍ଦ</h3><div style="padding:14px 16px"><table style="width:100%;border-collapse:collapse;font-size:13px"><tbody>${terms}</tbody></table></div></section>
-      ${bilingualBlock("3. Real-life example · ଦୈନନ୍ଦିନ ଉଦାହରଣ",l.example_en,l.example_or)}
-      ${bilingualBlock("4. Try it yourself · ନିଜେ କର",l.activity_en,l.activity_or)}
-      ${bilingualBlock("5. Exam revision · ପରୀକ୍ଷା ପାଇଁ ମନେ ରଖ",l.exam_en,l.exam_or)}
-      <section class="learning-block"><h3>6. Check your understanding · ନିଜ ଜ୍ଞାନ ଯାଞ୍ଚ କର</h3><div style="padding:5px 16px 18px">${questions}<button id="checkQuiz" class="quiz-submit">Check answers · ଉତ୍ତର ଯାଞ୍ଚ କର</button><p id="quizScore" class="quiz-feedback" aria-live="polite"></p></div></section>
-      <button id="completeLesson" class="complete-button ${completed.includes(id)?"done":""}">${completed.includes(id)?"✓ Completed · ପଢ଼ା ସମ୍ପୂର୍ଣ୍ଣ":"Mark lesson complete · ପାଠ ସମ୍ପୂର୍ଣ୍ଣ କର"}</button>
+
+  function makeSection(title, content) {
+    if (!content) return "";
+
+    return `
+      <article class="callout">
+        <h3>${esc(title)}</h3>
+        ${content}
+      </article>
     `;
-    $("lessonDialog").showModal();
-    $("checkQuiz").addEventListener("click",()=>checkQuiz(l));
-    $("completeLesson").addEventListener("click",()=>{
-      if(!completed.includes(id))completed.push(id);saveCompleted();
-      $("completeLesson").textContent="✓ Completed · ପଢ଼ା ସମ୍ପୂର୍ଣ୍ଣ";$("completeLesson").classList.add("done");
-      if(currentSubject)showSubject(currentSubject);
+  }
+
+  // ==================================================
+  // 3. SCIENCE DATA INTEGRATION
+  // ==================================================
+
+  function convertScienceChapter(ch) {
+    const english = [
+      ch.introduction?.en || "",
+      ...(ch.concepts || []).map(c =>
+        `${c.heading || ""}\n${c.en || ""}`
+      )
+    ].filter(Boolean).join("\n\n");
+
+    const odia = [
+      ch.introduction?.or || "",
+      ...(ch.concepts || []).map(c =>
+        `${c.headingOr || ""}\n${c.or || ""}`
+      )
+    ].filter(Boolean).join("\n\n");
+
+    const firstQuiz = ch.mcqs?.[0] || {};
+
+    return {
+      title: ch.title,
+      topic: "Science • Chapter " + ch.chapter,
+
+      en: english,
+      or: odia,
+
+      example: (ch.workedExamples || []).map((x, i) =>
+        `${i + 1}. ${x.question}\n${x.solution}`
+      ).join("\n\n"),
+
+      key: (ch.revisionPoints || []).join("\n"),
+
+      question: firstQuiz.question || "What did you learn?",
+      options: firstQuiz.options || [],
+      answer: firstQuiz.answer ?? 0,
+      why: firstQuiz.explanation || "",
+
+      science: ch
+    };
+  }
+
+  function addScienceSubject() {
+    const scienceData = window.CLASS6_SCIENCE;
+
+    if (!Array.isArray(scienceData) || !scienceData.length) {
+      console.error("Science data not loaded. Check data/science.js.");
+      return;
+    }
+
+    // Avoid duplicate Science subjects.
+    const existing = D.subjects.find(s => s.id === "science");
+
+    const chapters = scienceData.map(convertScienceChapter);
+
+    if (existing) {
+      existing.chapters = chapters;
+      existing.description =
+        "Detailed Science lessons, experiments and examination practice.";
+      existing.icon = "🔬";
+      return;
+    }
+
+    D.subjects.push({
+      id: "science",
+      name: "Science",
+      odia: "ବିଜ୍ଞାନ",
+      icon: "🔬",
+      description:
+        "Detailed Science lessons, experiments and examination practice.",
+      chapters
+    });
+
+    console.log(
+      "Science successfully integrated:",
+      chapters.length,
+      "chapter(s)"
+    );
+  }
+
+  addScienceSubject();
+
+  // ==================================================
+  // 4. ALL LESSONS AND PROGRESS
+  // ==================================================
+
+  function allLessons() {
+    return D.subjects.flatMap(s =>
+      s.chapters.map((l, i) => ({
+        subject: s,
+        lesson: l,
+        index: i,
+        key: s.id + "-" + i
+      }))
+    );
+  }
+
+  function updateProgress() {
+    const lessons = allLessons();
+    const completed = lessons.filter(x => done.has(x.key)).length;
+
+    $("progress").textContent =
+      completed + " / " + lessons.length;
+
+    $("bar").style.width =
+      (lessons.length
+        ? completed / lessons.length * 100
+        : 0) + "%";
+
+    $("caption").textContent = completed
+      ? Math.round(completed / lessons.length * 100) +
+        "% of lessons completed."
+      : "Complete a lesson to begin.";
+  }
+
+  // ==================================================
+  // 5. SUBJECT CARDS
+  // ==================================================
+
+  function renderSubjects(searchText = "") {
+    const container = $("subjects");
+    container.innerHTML = "";
+
+    const query = searchText.toLowerCase();
+
+    D.subjects
+      .filter(s => {
+        const text = [
+          s.name,
+          s.odia,
+          s.description,
+          ...s.chapters.map(c => c.title + " " + c.topic)
+        ].join(" ").toLowerCase();
+
+        return text.includes(query);
+      })
+      .forEach(s => {
+        const button = document.createElement("button");
+
+        button.className = "subject";
+
+        button.innerHTML = `
+          <i>${esc(s.icon)}</i>
+          <b>${esc(s.name)} · ${esc(s.odia)}</b>
+          <small>
+            ${s.chapters.length} lessons<br>
+            ${esc(s.description)}
+          </small>
+        `;
+
+        button.onclick = () => openSubject(s.id);
+
+        container.appendChild(button);
+      });
+  }
+
+  // ==================================================
+  // 6. OPEN SUBJECT
+  // ==================================================
+
+  function openSubject(id) {
+    subject = D.subjects.find(s => s.id === id);
+
+    if (!subject) return;
+
+    $("reader").classList.add("hidden");
+    $("lessons").classList.remove("hidden");
+
+    $("subheading").textContent =
+      subject.name.toUpperCase() + " • " + subject.odia;
+
+    $("subname").textContent = subject.name + " lessons";
+    $("subdesc").textContent = subject.description;
+
+    renderLessonList();
+
+    $("lessons").scrollIntoView({ behavior: "smooth" });
+  }
+
+  // ==================================================
+  // 7. LESSON LIST
+  // ==================================================
+
+  function renderLessonList() {
+    if (!subject) return;
+
+    const container = $("lessonlist");
+    container.innerHTML = "";
+
+    subject.chapters.forEach((l, i) => {
+      const button = document.createElement("button");
+      const key = subject.id + "-" + i;
+
+      button.className = "lesson";
+
+      button.innerHTML = `
+        <span class="num">${String(i + 1).padStart(2, "0")}</span>
+        <span>
+          <b>
+            ${esc(l.title)}
+            ${done.has(key) ? " ✓" : ""}
+          </b>
+          <small>${esc(l.topic || "")}</small>
+        </span>
+      `;
+
+      button.onclick = () => openLesson(i);
+
+      container.appendChild(button);
     });
   }
-  function checkQuiz(l){
-    let score=0,answered=0;
-    l.questions.forEach((q,i)=>{
-      const selected=document.querySelector(`input[name="q${i}"]:checked`);
-      const box=$(`feedback${i}`);
-      if(!selected){box.textContent="Choose an answer · ଗୋଟିଏ ଉତ୍ତର ବାଛ";box.style.color="#a16207";return;}
-      answered++;const correct=Number(selected.value)===q.answer;if(correct)score++;
-      box.textContent=(correct?"Correct! ":"Not quite. ")+q.why;box.style.color=correct?"#166534":"#b45309";
+
+  // ==================================================
+  // 8. SCIENCE: LEARNING OBJECTIVES
+  // ==================================================
+
+  function renderObjectives(ch) {
+    const items = ch.learningObjectives || [];
+
+    if (!items.length) return "";
+
+    return makeSection(
+      "🎯 Learning objectives / ଶିକ୍ଷଣ ଉଦ୍ଦେଶ୍ୟ",
+      `<ul>${items.map(x => `<li>${nl(x)}</li>`).join("")}</ul>`
+    );
+  }
+
+  // ==================================================
+  // 9. SCIENCE: SCIENTIFIC METHOD
+  // ==================================================
+
+  function renderScientificMethod(ch) {
+    const items = ch.scientificMethod || [];
+
+    if (!items.length) return "";
+
+    const html = items.map((x, i) => `
+      <div class="concept">
+        <b>${i + 1}. ${esc(x.step)}</b>
+        <p>${languageHTML(x.meaning, x.meaningOr)}</p>
+      </div>
+    `).join("");
+
+    return makeSection(
+      "🔬 Scientific method / ବୈଜ୍ଞାନିକ ପଦ୍ଧତି",
+      html
+    );
+  }
+
+  // ==================================================
+  // 10. SCIENCE: WORKED EXAMPLES
+  // ==================================================
+
+  function renderWorkedExamples(ch) {
+    const items = ch.workedExamples || [];
+
+    if (!items.length) return "";
+
+    const html = items.map((x, i) => `
+      <div class="concept">
+        <h4>Example ${i + 1}</h4>
+        <p><b>${languageHTML(x.question, x.questionOr)}</b></p>
+        <p><b>Solution / ସମାଧାନ:</b></p>
+        <p>${languageHTML(x.solution, x.solutionOr)}</p>
+      </div>
+    `).join("");
+
+    return makeSection(
+      "🧮 Worked examples / ସମାଧାନ ସହିତ ଉଦାହରଣ",
+      html
+    );
+  }
+
+  // ==================================================
+  // 11. SCIENCE: ACTIVITIES
+  // ==================================================
+
+  function renderActivities(ch) {
+    const items = ch.activities || [];
+
+    if (!items.length) return "";
+
+    const html = items.map((x, i) => {
+      const procedures = lang === "en"
+        ? x.procedure || []
+        : lang === "or"
+          ? x.procedureOr || []
+          : (x.procedure || []).map((p, j) =>
+              p + "\n" + (x.procedureOr?.[j] || "")
+            );
+
+      return `
+        <div class="concept">
+          <h4>${i + 1}. ${esc(languageText(x.title, x.titleOr))}</h4>
+
+          <p>
+            <b>Materials / ଆବଶ୍ୟକ ସାମଗ୍ରୀ:</b><br>
+            ${languageHTML(x.materials, x.materialsOr)}
+          </p>
+
+          <p><b>Procedure / ପ୍ରକ୍ରିୟା:</b></p>
+
+          <ol>
+            ${procedures.map(p => `<li>${nl(p)}</li>`).join("")}
+          </ol>
+
+          <p>
+            <b>Conclusion / ନିଷ୍କର୍ଷ:</b><br>
+            ${languageHTML(x.conclusion, x.conclusionOr)}
+          </p>
+        </div>
+      `;
+    }).join("");
+
+    return makeSection(
+      "🧪 Practical activities / ପ୍ରାୟୋଗିକ କାର୍ଯ୍ୟକଳାପ",
+      html
+    );
+  }
+
+  // ==================================================
+  // 12. SCIENCE: SHORT QUESTIONS
+  // ==================================================
+
+  function renderShortQuestions(ch) {
+    const items = ch.shortQuestions || [];
+
+    if (!items.length) return "";
+
+    const html = items.map((x, i) => `
+      <div class="concept">
+        <p>
+          <b>${i + 1}. ${languageHTML(x.q, x.qOr)}</b>
+        </p>
+        <p>
+          <b>Answer / ଉତ୍ତର:</b><br>
+          ${languageHTML(x.a, x.aOr)}
+        </p>
+      </div>
+    `).join("");
+
+    return makeSection(
+      "✍️ Short-answer questions / ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର",
+      html
+    );
+  }
+
+  // ==================================================
+  // 13. SCIENCE: LONG QUESTIONS
+  // ==================================================
+
+  function renderLongQuestions(ch) {
+    const items = ch.longQuestions || [];
+
+    if (!items.length) return "";
+
+    const html = items.map((x, i) => `
+      <div class="concept">
+        <p>
+          <b>${i + 1}. ${languageHTML(x.q, x.qOr)}</b>
+        </p>
+        <p>
+          <b>Answer / ଉତ୍ତର:</b><br>
+          ${languageHTML(x.a, x.aOr)}
+        </p>
+      </div>
+    `).join("");
+
+    return makeSection(
+      "📘 Long-answer questions / ବିସ୍ତୃତ ପ୍ରଶ୍ନୋତ୍ତର",
+      html
+    );
+  }
+
+  // ==================================================
+  // 14. SCIENCE: INTERACTIVE MCQ PRACTICE
+  // ==================================================
+
+  function renderMCQs(ch) {
+    const items = ch.mcqs || [];
+
+    if (!items.length) return "";
+
+    const html = items.map((x, i) => `
+      <div class="concept science-mcq" data-mcq="${i}">
+        <p><b>${i + 1}. ${esc(x.question)}</b></p>
+
+        <div class="science-mcq-options">
+          ${(x.options || []).map((option, j) => `
+            <button
+              type="button"
+              class="science-option"
+              data-question="${i}"
+              data-answer="${j}"
+            >
+              ${String.fromCharCode(65 + j)}. ${esc(option)}
+            </button>
+          `).join("")}
+        </div>
+
+        <p class="science-mcq-feedback" aria-live="polite"></p>
+      </div>
+    `).join("");
+
+    return makeSection(
+      "📝 Chapter MCQ practice / ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ",
+      html
+    );
+  }
+
+  function attachMCQEvents(ch) {
+    document.querySelectorAll(".science-option").forEach(button => {
+      button.onclick = () => {
+        const questionIndex = Number(button.dataset.question);
+        const selected = Number(button.dataset.answer);
+        const mcq = ch.mcqs[questionIndex];
+
+        const parent = button.closest(".science-mcq");
+        const feedback = parent.querySelector(".science-mcq-feedback");
+        const buttons = parent.querySelectorAll(".science-option");
+
+        buttons.forEach(b => {
+          b.disabled = true;
+
+          if (Number(b.dataset.answer) === Number(mcq.answer)) {
+            b.classList.add("correct");
+          }
+        });
+
+        if (selected === Number(mcq.answer)) {
+          feedback.textContent =
+            "Correct! / ସଠିକ୍ ଉତ୍ତର! " + mcq.explanation;
+        } else {
+          button.classList.add("wrong");
+
+          feedback.textContent =
+            "Incorrect. Correct answer: " +
+            mcq.options[mcq.answer] +
+            ". " + mcq.explanation;
+        }
+      };
     });
-    $("quizScore").textContent=`Score: ${score}/${l.questions.length} · Answered: ${answered}/${l.questions.length}`;
   }
-  function renderProgress(){
-    $("completedCount").textContent=completed.length;
-    const pct=lessons.length?Math.min(100,Math.round(completed.length/lessons.length*100)):0;
-    $("progressBar").style.width=pct+"%";
-    $("progressText").textContent=pct?`${pct}% of the available starter lessons completed.`:"Start your first lesson today.";
+
+  // ==================================================
+  // 15. SCIENCE: REVISION
+  // ==================================================
+
+  function renderRevision(ch) {
+    const items = ch.revisionPoints || [];
+
+    if (!items.length) return "";
+
+    return makeSection(
+      "📌 Important revision points / ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପୁନରାବୃତ୍ତି",
+      `<ul>${items.map(x => `<li>${nl(x)}</li>`).join("")}</ul>`
+    );
   }
-  $("backToSubjects").addEventListener("click",()=>{$("lessonArea").hidden=true;$("subjectGrid").hidden=false;currentSubject=null;});
-  $("searchInput").addEventListener("input",renderSearch);
-  $("closeDialog").addEventListener("click",()=>$("lessonDialog").close());
-  $("lessonDialog").addEventListener("click",e=>{if(e.target===$("lessonDialog"))$("lessonDialog").close();});
-  $("menuToggle").addEventListener("click",()=>{const nav=$("mainNav");nav.classList.toggle("open");$("menuToggle").setAttribute("aria-expanded",nav.classList.contains("open")?"true":"false");});
-  document.querySelectorAll("#mainNav a").forEach(a=>a.addEventListener("click",()=>$("mainNav").classList.remove("open")));
-  renderSubjects();renderProgress();
+
+  // ==================================================
+  // 16. SCIENCE: VOCABULARY
+  // ==================================================
+
+  function renderVocabulary(ch) {
+    const items = ch.vocabulary || [];
+
+    if (!items.length) return "";
+
+    const html = `
+      <ul>
+        ${items.map(x => `
+          <li>
+            <b>${esc(x.en || "")}</b>
+            — ${esc(x.or || "")}
+          </li>
+        `).join("")}
+      </ul>
+    `;
+
+    return makeSection(
+      "📖 Science vocabulary / ବିଜ୍ଞାନ ଶବ୍ଦାବଳୀ",
+      html
+    );
+  }
+
+  // ==================================================
+  // 17. COMPLETE SCIENCE READER
+  // ==================================================
+
+  function renderScienceContent(ch) {
+    if (!ch) return "";
+
+    return [
+      renderObjectives(ch),
+      renderScientificMethod(ch),
+      renderWorkedExamples(ch),
+      renderActivities(ch),
+      renderShortQuestions(ch),
+      renderLongQuestions(ch),
+      renderMCQs(ch),
+      renderRevision(ch),
+      renderVocabulary(ch)
+    ].join("");
+  }
+
+  // ==================================================
+  // 18. OPEN LESSON
+  // ==================================================
+
+  function openLesson(index) {
+    lesson = subject.chapters[index];
+
+    $("lessons").classList.add("hidden");
+    $("reader").classList.remove("hidden");
+
+    $("topic").textContent =
+      "LESSON " + (index + 1) + " • " + lesson.topic;
+
+    $("title").textContent = lesson.title;
+
+    const en = `
+      <article class="concept">
+        <h3>English explanation</h3>
+        <p>${nl(lesson.en)}</p>
+      </article>
+    `;
+
+    const od = `
+      <article class="concept odia">
+        <h3>ଓଡ଼ିଆରେ ବୁଝନ୍ତୁ</h3>
+        <p>${nl(lesson.or)}</p>
+      </article>
+    `;
+
+    $("explanations").innerHTML =
+      lang === "en" ? en :
+      lang === "or" ? od :
+      en + od;
+
+    $("example").textContent = lesson.example || "";
+    $("key").textContent = lesson.key || "";
+
+    // Quick check for all subjects.
+    $("question").textContent = lesson.question || "";
+
+    $("feedback").textContent = "";
+    $("options").innerHTML = "";
+
+    (lesson.options || []).forEach((option, i) => {
+      const button = document.createElement("button");
+
+      button.textContent =
+        String.fromCharCode(65 + i) + ". " + option;
+
+      button.onclick = () => {
+        [...$("options").children].forEach(b => {
+          b.disabled = true;
+        });
+
+        if (i === lesson.answer) {
+          button.classList.add("correct");
+        } else {
+          button.classList.add("wrong");
+
+          $("options").children[
+            lesson.answer
+          ]?.classList.add("correct");
+        }
+
+        $("feedback").textContent =
+          (i === lesson.answer ? "Correct! " : "Try again. ") +
+          (lesson.why || "");
+      };
+
+      $("options").appendChild(button);
+    });
+
+    // Extended Science reader.
+    let extra = $("scienceExtra");
+
+    if (!extra) {
+      extra = document.createElement("div");
+      extra.id = "scienceExtra";
+
+      $("reader").insertBefore(extra, $("complete"));
+    }
+
+    extra.innerHTML = renderScienceContent(lesson.science);
+
+    if (lesson.science) {
+      attachMCQEvents(lesson.science);
+    }
+
+    const key = subject.id + "-" + index;
+
+    $("complete").textContent = done.has(key)
+      ? "Lesson completed ✓"
+      : "Mark lesson complete ✓";
+
+    $("complete").classList.toggle("done", done.has(key));
+
+    $("reader").scrollIntoView({ behavior: "smooth" });
+  }
+
+  // ==================================================
+  // 19. LANGUAGE SWITCH
+  // ==================================================
+
+  $("language").onchange = event => {
+    lang = event.target.value;
+
+    if (subject && lesson) {
+      openLesson(subject.chapters.indexOf(lesson));
+    }
+  };
+
+  // ==================================================
+  // 20. SEARCH
+  // ==================================================
+
+  $("search").oninput = event => {
+    $("lessons").classList.add("hidden");
+    $("reader").classList.add("hidden");
+
+    renderSubjects(event.target.value);
+  };
+
+  $("all").onclick = () => {
+    $("search").value = "";
+
+    renderSubjects();
+
+    $("lessons").classList.add("hidden");
+    $("reader").classList.add("hidden");
+  };
+
+  // ==================================================
+  // 21. NAVIGATION
+  // ==================================================
+
+  $("close").onclick = () => {
+    $("lessons").classList.add("hidden");
+  };
+
+  $("back").onclick = () => {
+    $("reader").classList.add("hidden");
+    $("lessons").classList.remove("hidden");
+
+    renderLessonList();
+  };
+
+  // ==================================================
+  // 22. MARK LESSON COMPLETE
+  // ==================================================
+
+  $("complete").onclick = () => {
+    if (!subject || !lesson) return;
+
+    const index = subject.chapters.indexOf(lesson);
+    const key = subject.id + "-" + index;
+
+    done.add(key);
+
+    localStorage.setItem(
+      "ursClass6Done",
+      JSON.stringify([...done])
+    );
+
+    $("complete").textContent = "Lesson completed ✓";
+    $("complete").classList.add("done");
+
+    updateProgress();
+    renderLessonList();
+  };
+
+  // ==================================================
+  // 23. INITIALIZE WEBSITE
+  // ==================================================
+
+  renderSubjects();
+  updateProgress();
+
+  console.log("URS Adarsh Learning Bridge initialized.");
+  console.log("Total subjects:", D.subjects.length);
+  console.log(
+    "Science chapters:",
+    D.subjects.find(s => s.id === "science")?.chapters.length || 0
+  );
+
 })();
