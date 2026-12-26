@@ -1,5 +1,10 @@
 
 window.CLASS6_SCIENCE = [
+
+  // =========================================================
+  // CHAPTER 1: THE WONDERFUL WORLD OF SCIENCE
+  // =========================================================
+
   {
     id: "science-chapter-1",
     chapter: 1,
@@ -7,187 +12,367 @@ window.CLASS6_SCIENCE = [
     odiaTitle: "ବିଜ୍ଞାନର ଅଦ୍ଭୁତ ଜଗତ",
 
     learningObjectives: [
-      "Understand the meaning and importance of science.",
-      "Identify examples of science in everyday life.",
-      "Learn observation, questioning and experimentation.",
-      "Understand how scientists investigate problems."
+      "Understand what science means.",
+      "Recognise science in everyday life.",
+      "Learn how observation and questioning help us understand the world.",
+      "Understand the steps of scientific investigation.",
+      "Develop curiosity and a scientific attitude."
     ],
 
     introduction: {
-      en: `Science is a systematic way of understanding the natural world. It helps us discover how things work through observation, questioning, investigation and experiments.
+      en: `Have you ever wondered why the Sun rises in the morning, why rain falls from clouds, why plants grow towards sunlight, or why a ball rolls when you push it?
 
-Science is not limited to laboratories. It is present in our homes, schools, farms, hospitals and the environment around us.`,
-      or: `ବିଜ୍ଞାନ ହେଉଛି ପ୍ରାକୃତିକ ଜଗତକୁ ବୁଝିବାର ଏକ ବ୍ୟବସ୍ଥିତ ପଦ୍ଧତି। ପର୍ଯ୍ୟବେକ୍ଷଣ, ପ୍ରଶ୍ନ, ଅନୁସନ୍ଧାନ ଓ ପରୀକ୍ଷଣ ମାଧ୍ୟମରେ ଆମେ ବିଜ୍ଞାନ ଦ୍ୱାରା ବିଭିନ୍ନ ବିଷୟ ଜାଣିପାରୁ।
+These questions are the beginning of science.
 
-ବିଜ୍ଞାନ କେବଳ ପରୀକ୍ଷାଗାରରେ ସୀମିତ ନୁହେଁ। ଏହା ଆମ ଘର, ବିଦ୍ୟାଳୟ, କୃଷିକ୍ଷେତ୍ର, ଡାକ୍ତରଖାନା ଓ ପରିବେଶରେ ରହିଛି।`
+Science is a way of understanding the world around us. It helps us explore nature, living things, materials, energy, the Earth and the universe.
+
+Think of science as being a detective. A detective observes clues, asks questions, collects information and tries to find the truth. Scientists also follow a similar process.
+
+Science is not just a subject in a textbook. It is present in our homes, schools, playgrounds, farms, hospitals and everywhere around us.`,
+      or: `ତୁମେ କେବେ ଭାବିଛ କି ସକାଳେ ସୂର୍ଯ୍ୟ କାହିଁକି ଉଦୟ ହୁଏ, ମେଘରୁ ବର୍ଷା କାହିଁକି ହୁଏ, ଗଛ ସୂର୍ଯ୍ୟକିରଣ ଆଡ଼କୁ କାହିଁକି ବଢ଼େ କିମ୍ବା ତୁମେ ଠେଲିଲେ ବଲ୍ କାହିଁକି ଗଡ଼େ?
+
+ଏହିପରି ପ୍ରଶ୍ନରୁ ବିଜ୍ଞାନର ଆରମ୍ଭ ହୁଏ।
+
+ବିଜ୍ଞାନ ହେଉଛି ଆମ ଚାରିପାଖର ଜଗତକୁ ବୁଝିବାର ଏକ ଉପାୟ। ଏହା ଆମକୁ ପ୍ରକୃତି, ଜୀବଜନ୍ତୁ, ପଦାର୍ଥ, ଶକ୍ତି, ପୃଥିବୀ ଓ ବ୍ରହ୍ମାଣ୍ଡ ବିଷୟରେ ଜାଣିବାରେ ସାହାଯ୍ୟ କରେ।
+
+ବିଜ୍ଞାନକୁ ଜଣେ ଗୁପ୍ତଚରଙ୍କ କାମ ସହିତ ତୁଳନା କରିପାରିବା। ଗୁପ୍ତଚର ଘଟଣାକୁ ଦେଖନ୍ତି, ପ୍ରଶ୍ନ ପଚାରନ୍ତି, ତଥ୍ୟ ସଂଗ୍ରହ କରନ୍ତି ଏବଂ ସତ୍ୟ ଖୋଜନ୍ତି। ବୈଜ୍ଞାନିକମାନେ ମଧ୍ୟ ଏହିପରି କାମ କରନ୍ତି।
+
+ବିଜ୍ଞାନ କେବଳ ପାଠ୍ୟପୁସ୍ତକର ଏକ ବିଷୟ ନୁହେଁ। ଏହା ଆମ ଘର, ବିଦ୍ୟାଳୟ, ଖେଳପଡ଼ିଆ, କ୍ଷେତ, ଡାକ୍ତରଖାନା ଓ ଆମ ଚାରିପାଖରେ ରହିଛି।`
     },
 
     concepts: [
       {
-        heading: "1. Meaning of Science",
-        headingOr: "୧. ବିଜ୍ଞାନର ଅର୍ଥ",
-        en: `Science is the systematic study of the natural world using observation, investigation and evidence.
+        heading: "1. What is Science?",
+        headingOr: "୧. ବିଜ୍ଞାନ କ'ଣ?",
+        en: `Science is the systematic study of the natural world through observation, questions, experiments and evidence.
 
-Examples of scientific questions:
-- Why does ice melt?
-- Why do plants need sunlight?
-- Why does a magnet attract iron?
-- Why does rain fall from clouds?
+Let us understand this with an example.
 
-Science helps us investigate these questions instead of accepting explanations without evidence.`,
-        or: `ପର୍ଯ୍ୟବେକ୍ଷଣ, ଅନୁସନ୍ଧାନ ଓ ପ୍ରମାଣ ବ୍ୟବହାର କରି ପ୍ରାକୃତିକ ଜଗତକୁ ବ୍ୟବସ୍ଥିତ ଭାବରେ ଅଧ୍ୟୟନ କରିବାକୁ ବିଜ୍ଞାନ କୁହାଯାଏ।
+Suppose you notice that a plant kept near a window is growing towards the sunlight. You may ask:
 
-ବୈଜ୍ଞାନିକ ପ୍ରଶ୍ନର ଉଦାହରଣ:
-- ବରଫ କାହିଁକି ତରଳିଯାଏ?
-- ଗଛକୁ ସୂର୍ଯ୍ୟାଲୋକ କାହିଁକି ଦରକାର?
-- ଚୁମ୍ବକ ଲୁହାକୁ କାହିଁକି ଆକର୍ଷଣ କରେ?
-- ମେଘରୁ ବର୍ଷା କାହିଁକି ହୁଏ?
+Why is the plant bending towards the window?
 
-ପ୍ରମାଣ ମାଧ୍ୟମରେ ଏହି ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଖୋଜିବାରେ ବିଜ୍ଞାନ ସାହାଯ୍ୟ କରେ।`
+You observe the plant for several days. You may compare it with another plant placed in a different position. After collecting observations, you can draw a conclusion.
+
+This is scientific thinking.
+
+Remember: Science is based on evidence, not simply on imagination or guesses.`,
+        or: `ବିଜ୍ଞାନ ହେଉଛି ପର୍ଯ୍ୟବେକ୍ଷଣ, ପ୍ରଶ୍ନ, ପରୀକ୍ଷା ଓ ପ୍ରମାଣ ମାଧ୍ୟମରେ ପ୍ରାକୃତିକ ଜଗତର ବ୍ୟବସ୍ଥିତ ଅଧ୍ୟୟନ।
+
+ଏକ ଉଦାହରଣ ଦେଖିବା।
+
+ଧର, ତୁମେ ଦେଖିଲ ଯେ ଝରକା ପାଖରେ ରଖାଯାଇଥିବା ଗଛଟି ସୂର୍ଯ୍ୟକିରଣ ଆଡ଼କୁ ବଢ଼ୁଛି। ତୁମ ମନରେ ପ୍ରଶ୍ନ ଆସିପାରେ:
+
+ଗଛଟି ଝରକା ଆଡ଼କୁ କାହିଁକି ନଇଁ ବଢ଼ୁଛି?
+
+ତୁମେ କିଛି ଦିନ ଗଛଟିକୁ ଦେଖିପାରିବ। ଅନ୍ୟ ସ୍ଥାନରେ ରଖାଯାଇଥିବା ଗଛ ସହିତ ତୁଳନା କରିପାରିବ। ପର୍ଯ୍ୟବେକ୍ଷଣ ପରେ ଏକ ନିଷ୍କର୍ଷରେ ପହଞ୍ଚିପାରିବ।
+
+ଏହା ହେଉଛି ବୈଜ୍ଞାନିକ ଚିନ୍ତାଧାରା।
+
+ମନେରଖ: ବିଜ୍ଞାନ ପ୍ରମାଣ ଉପରେ ଆଧାରିତ, କେବଳ କଳ୍ପନା ବା ଅନୁମାନ ଉପରେ ନୁହେଁ।`
       },
       {
         heading: "2. Science in Everyday Life",
         headingOr: "୨. ଦୈନନ୍ଦିନ ଜୀବନରେ ବିଜ୍ଞାନ",
-        en: `Science makes our daily life easier and more comfortable.
+        en: `Science is involved in many activities we perform every day.
 
-1. Electricity: Operates fans, lights and household appliances.
-2. Medicine: Helps doctors diagnose and treat diseases.
-3. Agriculture: Helps farmers improve crop production.
-4. Transport: Helps us travel using cars, trains and aircraft.
-5. Communication: Mobile phones and the internet help people communicate.
-6. Weather forecasting: Scientific instruments help predict weather conditions.`,
-        or: `ବିଜ୍ଞାନ ଆମର ଦୈନନ୍ଦିନ ଜୀବନକୁ ସହଜ ଓ ସୁବିଧାଜନକ କରିଥାଏ।
+At home:
+- A refrigerator keeps food cool.
+- A pressure cooker helps cook food faster.
+- An electric bulb produces light.
+- Soap helps remove dirt.
 
-୧. ବିଦ୍ୟୁତ୍: ପଙ୍ଖା, ଆଲୋକ ଓ ଘରୋଇ ଉପକରଣ ଚଳାଇଥାଏ।
-୨. ଔଷଧ: ଡାକ୍ତରମାନଙ୍କୁ ରୋଗ ଚିହ୍ନଟ ଓ ଚିକିତ୍ସାରେ ସାହାଯ୍ୟ କରେ।
-୩. କୃଷି: ଫସଲ ଉତ୍ପାଦନ ବୃଦ୍ଧିରେ ସାହାଯ୍ୟ କରେ।
-୪. ପରିବହନ: କାର, ଟ୍ରେନ୍ ଓ ବିମାନ ଯାତ୍ରା ସମ୍ଭବ କରେ।
-୫. ଯୋଗାଯୋଗ: ମୋବାଇଲ୍ ଓ ଇଣ୍ଟରନେଟ୍ ଦ୍ୱାରା ଯୋଗାଯୋଗ ସହଜ ହୁଏ।
-୬. ପାଣିପାଗ ପୂର୍ବାନୁମାନ: ବୈଜ୍ଞାନିକ ଯନ୍ତ୍ରପାତି ପାଣିପାଗ ବିଷୟରେ ଆଗୁଆ ସୂଚନା ଦିଏ।`
+At school:
+- We use lenses in microscopes to observe tiny objects.
+- We use magnets to learn about magnetic materials.
+- We use measuring instruments to measure length and temperature.
+
+In transport:
+- Buses, trains and cars use scientific principles to move.
+- Brakes help vehicles slow down and stop.
+
+In healthcare:
+- Doctors use thermometers to measure body temperature.
+- X-ray machines help doctors examine bones.
+
+Science makes our lives safer, easier and more comfortable.`,
+        or: `ଆମେ ପ୍ରତିଦିନ କରୁଥିବା ଅନେକ କାମରେ ବିଜ୍ଞାନର ବ୍ୟବହାର ହୁଏ।
+
+ଘରେ:
+- ରେଫ୍ରିଜରେଟର ଖାଦ୍ୟକୁ ଥଣ୍ଡା ରଖେ।
+- ପ୍ରେସର କୁକର ଖାଦ୍ୟକୁ ଶୀଘ୍ର ରାନ୍ଧିବାରେ ସାହାଯ୍ୟ କରେ।
+- ବିଦ୍ୟୁତ ବଲ୍ବ ଆଲୋକ ଦିଏ।
+- ସାବୁନ ମଇଳା ସଫା କରିବାରେ ସାହାଯ୍ୟ କରେ।
+
+ବିଦ୍ୟାଳୟରେ:
+- ଅଣୁବୀକ୍ଷଣ ଯନ୍ତ୍ରରେ ଲେନ୍ସ ବ୍ୟବହାର କରି ଛୋଟ ବସ୍ତୁ ଦେଖାଯାଏ।
+- ଚୁମ୍ବକ ଦ୍ୱାରା ଚୁମ୍ବକୀୟ ପଦାର୍ଥ ବିଷୟରେ ଶିଖୁ।
+- ମାପ ଯନ୍ତ୍ର ଦ୍ୱାରା ଲମ୍ବ ଓ ତାପମାତ୍ରା ମାପୁ।
+
+ଯାତାୟାତରେ:
+- ବସ୍, ଟ୍ରେନ୍ ଓ କାର ବୈଜ୍ଞାନିକ ନିୟମ ଅନୁସାରେ ଚାଲେ।
+- ବ୍ରେକ୍ ଗାଡ଼ିର ବେଗ କମାଇବା ଓ ଅଟକାଇବାରେ ସାହାଯ୍ୟ କରେ।
+
+ସ୍ୱାସ୍ଥ୍ୟସେବାରେ:
+- ଥର୍ମୋମିଟର ଦ୍ୱାରା ଶରୀରର ତାପମାତ୍ରା ମପାଯାଏ।
+- ଏକ୍ସ-ରେ ଯନ୍ତ୍ର ଡାକ୍ତରଙ୍କୁ ହାଡ଼ ପରୀକ୍ଷା କରିବାରେ ସାହାଯ୍ୟ କରେ।
+
+ବିଜ୍ଞାନ ଆମ ଜୀବନକୁ ଅଧିକ ସୁରକ୍ଷିତ, ସହଜ ଓ ସୁବିଧାଜନକ କରେ।`
       },
       {
-        heading: "3. Observation and Questioning",
+        heading: "3. Observation and Questions",
         headingOr: "୩. ପର୍ଯ୍ୟବେକ୍ଷଣ ଓ ପ୍ରଶ୍ନ",
-        en: `Observation means carefully looking at an object, event or process and collecting information about it.
+        en: `Observation means carefully looking at something and collecting information using our senses or suitable instruments.
 
-For example, observe a plant:
-- What is the colour of its leaves?
-- How many leaves does it have?
-- Is it growing towards sunlight?
-- Does it look healthy?
+We use:
+- Eyes to see colour, shape and movement.
+- Ears to hear sounds.
+- Nose to identify smells.
+- Skin to feel texture and temperature.
+- Instruments to measure things accurately.
 
-Questioning helps us identify what we want to understand or investigate.`,
-        or: `ପର୍ଯ୍ୟବେକ୍ଷଣ ଅର୍ଥ କୌଣସି ବସ୍ତୁ, ଘଟଣା ବା ପ୍ରକ୍ରିୟାକୁ ଧ୍ୟାନର ସହିତ ଦେଖି ତଥ୍ୟ ସଂଗ୍ରହ କରିବା।
+Example: If you observe a leaf, you may notice its colour, shape, veins, size and texture.
 
-ଉଦାହରଣ ସ୍ୱରୂପ, ଗୋଟିଏ ଗଛକୁ ଦେଖ:
-- ଏହାର ପତ୍ରର ରଙ୍ଗ କ'ଣ?
-- ଏଥିରେ କେତୋଟି ପତ୍ର ଅଛି?
-- ଏହା ସୂର୍ଯ୍ୟାଲୋକ ଆଡ଼କୁ ବଢ଼ୁଛି କି?
-- ଗଛଟି ସୁସ୍ଥ ଦେଖାଯାଉଛି କି?
+A good scientist does not stop after observing. The scientist asks questions.
 
-ପ୍ରଶ୍ନ ପଚାରିବା ଦ୍ୱାରା ଆମେ କେଉଁ ବିଷୟ ଜାଣିବାକୁ ଚାହୁଁଛୁ ତାହା ବୁଝିପାରୁ।`
+Examples:
+- Why are some leaves broad?
+- Why do some objects float in water?
+- Why do shadows change during the day?
+
+Asking questions helps us explore and learn.`,
+        or: `ପର୍ଯ୍ୟବେକ୍ଷଣର ଅର୍ଥ ହେଉଛି କୌଣସି ବସ୍ତୁ ବା ଘଟଣାକୁ ଧ୍ୟାନର ସହିତ ଦେଖିବା ଏବଂ ଆମ ଇନ୍ଦ୍ରିୟ ବା ଉପଯୁକ୍ତ ଯନ୍ତ୍ର ଦ୍ୱାରା ତଥ୍ୟ ସଂଗ୍ରହ କରିବା।
+
+ଆମେ ବ୍ୟବହାର କରୁ:
+- ଆଖି ଦ୍ୱାରା ରଙ୍ଗ, ଆକାର ଓ ଗତି ଦେଖୁ।
+- କାନ ଦ୍ୱାରା ଶବ୍ଦ ଶୁଣୁ।
+- ନାକ ଦ୍ୱାରା ଗନ୍ଧ ଜାଣୁ।
+- ଚର୍ମ ଦ୍ୱାରା ସ୍ପର୍ଶ ଓ ତାପମାତ୍ରା ଅନୁଭବ କରୁ।
+- ଯନ୍ତ୍ର ଦ୍ୱାରା ବସ୍ତୁକୁ ସଠିକ୍ ଭାବରେ ମାପୁ।
+
+ଉଦାହରଣ: ଏକ ପତ୍ରକୁ ଦେଖିଲେ ତାହାର ରଙ୍ଗ, ଆକାର, ଶିରା, ଲମ୍ବ ଓ ଗଠନ ଜାଣିପାରିବା।
+
+ଜଣେ ଭଲ ବୈଜ୍ଞାନିକ କେବଳ ପର୍ଯ୍ୟବେକ୍ଷଣ କରି ରହିଯାଆନ୍ତି ନାହିଁ। ସେ ପ୍ରଶ୍ନ ମଧ୍ୟ ପଚାରନ୍ତି।
+
+ଉଦାହରଣ:
+- କେତେକ ପତ୍ର ଚଉଡ଼ା କାହିଁକି?
+- କେତେକ ବସ୍ତୁ ପାଣିରେ ଭାସେ କାହିଁକି?
+- ଦିନରେ ଛାଇର ଆକାର କାହିଁକି ବଦଳେ?
+
+ପ୍ରଶ୍ନ ପଚାରିବା ଆମକୁ ଅନୁସନ୍ଧାନ ଓ ଶିକ୍ଷାରେ ସାହାଯ୍ୟ କରେ।`
       },
       {
-        heading: "4. Experiments and Evidence",
-        headingOr: "୪. ପରୀକ୍ଷଣ ଓ ପ୍ରମାଣ",
-        en: `An experiment is a planned investigation performed to test an idea or prediction.
+        heading: "4. Scientific Investigation",
+        headingOr: "୪. ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନ",
+        en: `Scientific investigation is a planned way of finding answers to questions.
 
-Evidence is the information collected during observation or experimentation.
+A simple investigation often includes these steps:
 
-A good scientific explanation should be supported by evidence. If the results do not support our prediction, we should be ready to change our idea.`,
-        or: `କୌଣସି ଧାରଣା ବା ଅନୁମାନକୁ ପରୀକ୍ଷା କରିବା ପାଇଁ ଯୋଜନାବଦ୍ଧ ଭାବରେ କରାଯାଉଥିବା ଅନୁସନ୍ଧାନକୁ ପରୀକ୍ଷଣ କୁହାଯାଏ।
+1. Observe: Notice something interesting.
+2. Ask: Form a clear question.
+3. Predict: Suggest what you think may happen.
+4. Investigate: Carry out a suitable experiment or collect information.
+5. Record: Write down what you observe.
+6. Analyse: Compare the results.
+7. Conclude: Explain what the evidence tells you.
 
-ପର୍ଯ୍ୟବେକ୍ଷଣ ବା ପରୀକ୍ଷଣ ସମୟରେ ସଂଗ୍ରହ କରାଯାଇଥିବା ତଥ୍ୟକୁ ପ୍ରମାଣ କୁହାଯାଏ।
+Example:
+Question: Does a seed need water to germinate?
 
-ଏକ ଭଲ ବୈଜ୍ଞାନିକ ବ୍ୟାଖ୍ୟା ପ୍ରମାଣ ଉପରେ ଆଧାରିତ ହେବା ଉଚିତ।`
+You can place similar seeds in two containers. Keep one moist and the other dry. Observe them over several days.
+
+The observations help you understand the role of water in seed germination.
+
+A prediction is not automatically a correct answer. We must check it using evidence.`,
+        or: `ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନ ହେଉଛି ପ୍ରଶ୍ନର ଉତ୍ତର ଖୋଜିବାର ଏକ ଯୋଜନାବଦ୍ଧ ପଦ୍ଧତି।
+
+ଏକ ସରଳ ଅନୁସନ୍ଧାନରେ ସାଧାରଣତଃ ଏହି ପଦକ୍ଷେପଗୁଡ଼ିକ ରହିଥାଏ:
+
+୧. ପର୍ଯ୍ୟବେକ୍ଷଣ: କୌଣସି ଆକର୍ଷଣୀୟ ଘଟଣାକୁ ଲକ୍ଷ୍ୟ କରିବା।
+୨. ପ୍ରଶ୍ନ: ସ୍ପଷ୍ଟ ପ୍ରଶ୍ନ ତିଆରି କରିବା।
+୩. ପୂର୍ବାନୁମାନ: କ'ଣ ହୋଇପାରେ ତାହା ଅନୁମାନ କରିବା।
+୪. ଅନୁସନ୍ଧାନ: ଉପଯୁକ୍ତ ପରୀକ୍ଷା କରିବା ବା ତଥ୍ୟ ସଂଗ୍ରହ କରିବା।
+୫. ଲିପିବଦ୍ଧ କରିବା: ପର୍ଯ୍ୟବେକ୍ଷଣ ଲେଖିବା।
+୬. ବିଶ୍ଳେଷଣ: ଫଳାଫଳ ତୁଳନା କରିବା।
+୭. ନିଷ୍କର୍ଷ: ପ୍ରମାଣ କ'ଣ କହୁଛି ତାହା ବୁଝାଇବା।
+
+ଉଦାହରଣ:
+ପ୍ରଶ୍ନ: ମଞ୍ଜି ଅଙ୍କୁରିତ ହେବା ପାଇଁ ପାଣି ଆବଶ୍ୟକ କି?
+
+ସମାନ ପ୍ରକାରର କିଛି ମଞ୍ଜିକୁ ଦୁଇଟି ପାତ୍ରରେ ରଖ। ଗୋଟିଏ ପାତ୍ରର ମଞ୍ଜିକୁ ଓଦା ରଖ ଏବଂ ଅନ୍ୟଟିକୁ ଶୁଖିଲା ରଖ। କିଛି ଦିନ ଧରି ପର୍ଯ୍ୟବେକ୍ଷଣ କର।
+
+ଏହି ପର୍ଯ୍ୟବେକ୍ଷଣରୁ ମଞ୍ଜି ଅଙ୍କୁରିତ ହେବାରେ ପାଣିର ଭୂମିକା ବୁଝିପାରିବ।
+
+ପୂର୍ବାନୁମାନ ସବୁବେଳେ ସଠିକ୍ ଉତ୍ତର ନୁହେଁ। ପ୍ରମାଣ ଦ୍ୱାରା ଏହାକୁ ଯାଞ୍ଚ କରିବା ଆବଶ୍ୟକ।`
       },
       {
-        heading: "5. Scientific Thinking",
-        headingOr: "୫. ବୈଜ୍ଞାନିକ ଚିନ୍ତାଧାରା",
-        en: `Scientific thinking means being curious, asking questions, checking facts and making decisions based on evidence.
+        heading: "5. Experiments, Evidence and Conclusions",
+        headingOr: "୫. ପରୀକ୍ଷା, ପ୍ରମାଣ ଓ ନିଷ୍କର୍ଷ",
+        en: `An experiment is a planned activity used to investigate a question.
 
-Important habits:
-- Be curious.
-- Ask questions.
-- Observe carefully.
-- Do not accept every claim without checking.
-- Respect evidence.
-- Be willing to correct mistakes.`,
-        or: `ବୈଜ୍ଞାନିକ ଚିନ୍ତାଧାରା ଅର୍ଥ ଉତ୍ସୁକ ହେବା, ପ୍ରଶ୍ନ ପଚାରିବା, ତଥ୍ୟ ଯାଞ୍ଚ କରିବା ଓ ପ୍ରମାଣ ଆଧାରରେ ନିଷ୍ପତ୍ତି ନେବା।
+Evidence is the information collected during an investigation. It may include observations, measurements, photographs or recorded results.
 
-ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଅଭ୍ୟାସ:
-- ଉତ୍ସୁକ ହୁଅ।
-- ପ୍ରଶ୍ନ ପଚାର।
-- ଧ୍ୟାନର ସହିତ ଦେଖ।
-- ଯାଞ୍ଚ ନକରି କୌଣସି କଥାକୁ ସତ୍ୟ ବୋଲି ଗ୍ରହଣ କରନାହିଁ।
-- ପ୍ରମାଣକୁ ଗୁରୁତ୍ୱ ଦିଅ।
-- ଭୁଲ୍ ହେଲେ ତାହା ସୁଧାରିବାକୁ ପ୍ରସ୍ତୁତ ରୁହ।`
+A conclusion is an explanation based on the evidence.
+
+Imagine that you want to know whether sunlight affects plant growth.
+
+You grow two similar plants. One receives enough sunlight and the other receives very little sunlight. You provide both with suitable water and observe their growth.
+
+The observations are your evidence. Your conclusion should be based on what you actually observed.
+
+Scientists may repeat experiments to check whether results are reliable.
+
+If results do not support the original prediction, scientists must be ready to change their explanation.`,
+        or: `ପରୀକ୍ଷା ହେଉଛି କୌଣସି ପ୍ରଶ୍ନର ଉତ୍ତର ଖୋଜିବା ପାଇଁ କରାଯାଉଥିବା ଯୋଜନାବଦ୍ଧ କାର୍ଯ୍ୟ।
+
+ଅନୁସନ୍ଧାନ ସମୟରେ ସଂଗ୍ରହ କରାଯାଇଥିବା ତଥ୍ୟକୁ ପ୍ରମାଣ କୁହାଯାଏ। ଏଥିରେ ପର୍ଯ୍ୟବେକ୍ଷଣ, ମାପ, ଫଟୋ ବା ଲିଖିତ ଫଳାଫଳ ରହିପାରେ।
+
+ପ୍ରମାଣ ଆଧାରରେ ଦିଆଯାଇଥିବା ବ୍ୟାଖ୍ୟାକୁ ନିଷ୍କର୍ଷ କୁହାଯାଏ।
+
+ଧର, ତୁମେ ଜାଣିବାକୁ ଚାହୁଁଛ ଯେ ସୂର୍ଯ୍ୟକିରଣ ଗଛର ବୃଦ୍ଧିକୁ ପ୍ରଭାବିତ କରେ କି ନାହିଁ।
+
+ଦୁଇଟି ସମାନ ଗଛ ଲଗାଅ। ଗୋଟିଏ ଗଛକୁ ଯଥେଷ୍ଟ ସୂର୍ଯ୍ୟକିରଣ ମିଳିବା ଭଳି ରଖ ଏବଂ ଅନ୍ୟଟିକୁ କମ୍ ସୂର୍ଯ୍ୟକିରଣ ମିଳିବା ଭଳି ରଖ। ଉଭୟ ଗଛକୁ ଉପଯୁକ୍ତ ପାଣି ଦିଅ ଓ ସେମାନଙ୍କ ବୃଦ୍ଧି ଦେଖ।
+
+ତୁମର ପର୍ଯ୍ୟବେକ୍ଷଣ ହେଉଛି ପ୍ରମାଣ। ତୁମର ନିଷ୍କର୍ଷ ପ୍ରକୃତରେ ଦେଖିଥିବା ଫଳାଫଳ ଉପରେ ଆଧାରିତ ହେବା ଉଚିତ।
+
+ଫଳାଫଳ ଭରସାଯୋଗ୍ୟ କି ନୁହେଁ ଜାଣିବା ପାଇଁ ବୈଜ୍ଞାନିକମାନେ ପରୀକ୍ଷାକୁ ପୁନର୍ବାର କରିପାରନ୍ତି।
+
+ଯଦି ଫଳାଫଳ ପୂର୍ବାନୁମାନକୁ ସମର୍ଥନ ନକରେ, ତେବେ ବୈଜ୍ଞାନିକମାନେ ନିଜ ବ୍ୟାଖ୍ୟା ବଦଳାଇବାକୁ ପ୍ରସ୍ତୁତ ରହନ୍ତି।`
+      },
+      {
+        heading: "6. Scientific Attitude and Safety",
+        headingOr: "୬. ବୈଜ୍ଞାନିକ ମନୋଭାବ ଓ ସୁରକ୍ଷା",
+        en: `A scientific attitude means being curious, honest, patient and willing to learn from evidence.
+
+A good scientific thinker:
+- Asks questions.
+- Observes carefully.
+- Does not accept every claim without evidence.
+- Respects other people's ideas.
+- Accepts mistakes and learns from them.
+- Is ready to change an opinion when new evidence is available.
+
+Safety is very important during scientific activities.
+
+Always:
+- Follow your teacher's instructions.
+- Do not taste unknown substances.
+- Do not touch electrical wires or sockets.
+- Do not handle fire, chemicals or sharp objects without adult supervision.
+- Wash your hands after activities.
+
+Science should be learned through safe and responsible exploration.`,
+        or: `ବୈଜ୍ଞାନିକ ମନୋଭାବର ଅର୍ଥ ହେଉଛି ଜିଜ୍ଞାସୁ, ସଚ୍ଚୋଟ, ଧୈର୍ଯ୍ୟଶୀଳ ଓ ପ୍ରମାଣରୁ ଶିଖିବାକୁ ଇଚ୍ଛୁକ ହେବା।
+
+ଜଣେ ଭଲ ବୈଜ୍ଞାନିକ ଚିନ୍ତକ:
+- ପ୍ରଶ୍ନ ପଚାରନ୍ତି।
+- ଧ୍ୟାନର ସହିତ ପର୍ଯ୍ୟବେକ୍ଷଣ କରନ୍ତି।
+- ପ୍ରମାଣ ବିନା ପ୍ରତ୍ୟେକ କଥାକୁ ଗ୍ରହଣ କରନ୍ତି ନାହିଁ।
+- ଅନ୍ୟମାନଙ୍କ ମତାମତକୁ ସମ୍ମାନ କରନ୍ତି।
+- ଭୁଲ୍ ସ୍ୱୀକାର କରି ସେଥିରୁ ଶିଖନ୍ତି।
+- ନୂତନ ପ୍ରମାଣ ମିଳିଲେ ନିଜ ମତ ବଦଳାଇବାକୁ ପ୍ରସ୍ତୁତ ରହନ୍ତି।
+
+ବୈଜ୍ଞାନିକ କାର୍ଯ୍ୟ ସମୟରେ ସୁରକ୍ଷା ବହୁତ ଜରୁରୀ।
+
+ସବୁବେଳେ:
+- ଶିକ୍ଷକଙ୍କ ନିର୍ଦ୍ଦେଶ ପାଳନ କର।
+- ଅଜଣା ପଦାର୍ଥର ସ୍ୱାଦ ନିଅ ନାହିଁ।
+- ବିଦ୍ୟୁତ ତାର ବା ସକେଟ୍ ଛୁଅ ନାହିଁ।
+- ବୟସ୍କଙ୍କ ତତ୍ତ୍ୱାବଧାନ ବିନା ନିଆଁ, ରାସାୟନିକ ପଦାର୍ଥ ବା ଧାରୁଆ ବସ୍ତୁ ବ୍ୟବହାର କର ନାହିଁ।
+- କାର୍ଯ୍ୟ ପରେ ହାତ ଧୋଇଦିଅ।
+
+ବିଜ୍ଞାନକୁ ସୁରକ୍ଷିତ ଓ ଦାୟିତ୍ୱପୂର୍ଣ୍ଣ ଅନୁସନ୍ଧାନ ମାଧ୍ୟମରେ ଶିଖିବା ଉଚିତ।`
       }
     ],
 
     scientificMethod: [
-      { step: "Observation", odia: "ପର୍ଯ୍ୟବେକ୍ଷଣ", meaning: "Carefully examine something.", meaningOr: "କୌଣସି ବିଷୟକୁ ଧ୍ୟାନର ସହିତ ଦେଖିବା।" },
-      { step: "Question", odia: "ପ୍ରଶ୍ନ", meaning: "Ask what, why or how.", meaningOr: "କ'ଣ, କାହିଁକି ବା କିପରି ବୋଲି ପଚାରିବା।" },
-      { step: "Prediction", odia: "ଅନୁମାନ", meaning: "Suggest a possible result.", meaningOr: "ସମ୍ଭାବ୍ୟ ଫଳାଫଳ ବିଷୟରେ ଅନୁମାନ କରିବା।" },
-      { step: "Experiment", odia: "ପରୀକ୍ଷଣ", meaning: "Test the prediction.", meaningOr: "ଅନୁମାନକୁ ପରୀକ୍ଷା କରିବା।" },
-      { step: "Conclusion", odia: "ନିଷ୍କର୍ଷ", meaning: "Explain what the results show.", meaningOr: "ଫଳାଫଳ ଆଧାରରେ ଉପସଂହାରରେ ପହଞ୍ଚିବା।" }
+      {
+        step: "Observation",
+        odia: "ପର୍ଯ୍ୟବେକ୍ଷଣ",
+        meaning: "Carefully noticing something.",
+        meaningOr: "କୌଣସି ବିଷୟକୁ ଧ୍ୟାନର ସହିତ ଲକ୍ଷ୍ୟ କରିବା।"
+      },
+      {
+        step: "Question",
+        odia: "ପ୍ରଶ୍ନ",
+        meaning: "Asking what, why or how something happens.",
+        meaningOr: "କ'ଣ, କାହିଁକି ବା କିପରି ଘଟୁଛି ବୋଲି ପଚାରିବା।"
+      },
+      {
+        step: "Prediction",
+        odia: "ପୂର୍ବାନୁମାନ",
+        meaning: "Suggesting what may happen.",
+        meaningOr: "କ'ଣ ଘଟିପାରେ ବୋଲି ଅନୁମାନ କରିବା।"
+      },
+      {
+        step: "Investigation",
+        odia: "ଅନୁସନ୍ଧାନ",
+        meaning: "Collecting information or carrying out an experiment.",
+        meaningOr: "ତଥ୍ୟ ସଂଗ୍ରହ କରିବା ବା ପରୀକ୍ଷା କରିବା।"
+      },
+      {
+        step: "Conclusion",
+        odia: "ନିଷ୍କର୍ଷ",
+        meaning: "Explaining what the evidence shows.",
+        meaningOr: "ପ୍ରମାଣ ଆଧାରରେ ଫଳାଫଳ ବୁଝାଇବା।"
+      }
     ],
 
     workedExamples: [
       {
-        question: "Why does a wet cloth dry faster in sunlight than in shade?",
-        questionOr: "ଛାଇ ଅପେକ୍ଷା ସୂର୍ଯ୍ୟାଲୋକରେ ଓଦା କପଡ଼ା କାହିଁକି ଶୀଘ୍ର ଶୁଖେ?",
-        solution: `Sunlight provides heat. Heat increases the rate of evaporation of water from the cloth. Therefore, the cloth generally dries faster in sunlight.`,
-        solutionOr: `ସୂର୍ଯ୍ୟାଲୋକରୁ ତାପ ମିଳେ। ତାପ ଯୋଗୁଁ କପଡ଼ାରେ ଥିବା ପାଣି ଶୀଘ୍ର ବାଷ୍ପୀଭୂତ ହୁଏ। ତେଣୁ ସୂର୍ଯ୍ୟାଲୋକରେ କପଡ଼ା ଶୀଘ୍ର ଶୁଖେ।`
+        question: "A student notices that wet clothes dry faster in sunlight than in shade. What question can the student investigate?",
+        questionOr: "ଜଣେ ଛାତ୍ର ଦେଖିଲା ଯେ ଛାଇ ଅପେକ୍ଷା ସୂର୍ଯ୍ୟକିରଣରେ ଓଦା ପୋଷାକ ଶୀଘ୍ର ଶୁଖେ। ସେ କେଉଁ ପ୍ରଶ୍ନର ଅନୁସନ୍ଧାନ କରିପାରିବ?",
+        solution: "The student can investigate: Does sunlight affect how quickly wet clothes dry? The student can compare similar wet cloth pieces kept in sunlight and shade.",
+        solutionOr: "ଛାତ୍ରଟି ଏହି ପ୍ରଶ୍ନର ଅନୁସନ୍ଧାନ କରିପାରିବ: ସୂର୍ଯ୍ୟକିରଣ ଓଦା ପୋଷାକ ଶୁଖିବାର ବେଗକୁ ପ୍ରଭାବିତ କରେ କି? ସେ ସମାନ ଓଦା କପଡ଼ାକୁ ସୂର୍ଯ୍ୟକିରଣ ଓ ଛାଇରେ ରଖି ତୁଳନା କରିପାରିବ।"
       },
       {
-        question: "A student notices that one plant is healthy and another is pale. What should the student investigate?",
-        questionOr: "ଜଣେ ଛାତ୍ର ଦେଖିଲା ଯେ ଗୋଟିଏ ଗଛ ସୁସ୍ଥ ଓ ଅନ୍ୟଟି ଫିକା ଦେଖାଯାଉଛି। ସେ କ'ଣ ଅନୁସନ୍ଧାନ କରିବା ଉଚିତ?",
-        solution: `The student can investigate whether the plants receive different amounts of sunlight, water or nutrients. The student should compare the conditions and record observations.`,
-        solutionOr: `ଛାତ୍ରଟି ଗଛ ଦୁଇଟି କେତେ ସୂର୍ଯ୍ୟାଲୋକ, ପାଣି ଓ ପୋଷକତତ୍ତ୍ୱ ପାଉଛନ୍ତି ତାହା ଯାଞ୍ଚ କରିପାରିବ। ଉଭୟ ଗଛର ପରିସ୍ଥିତି ତୁଳନା କରି ତଥ୍ୟ ଲେଖିବା ଉଚିତ।`
+        question: "Why should a scientist record observations instead of depending only on memory?",
+        questionOr: "ଜଣେ ବୈଜ୍ଞାନିକ କେବଳ ସ୍ମୃତି ଉପରେ ନିର୍ଭର ନକରି ପର୍ଯ୍ୟବେକ୍ଷଣ ଲିପିବଦ୍ଧ କରିବା ଉଚିତ କାହିଁକି?",
+        solution: "Recording observations helps avoid forgetting details. It also makes it easier to compare results, identify patterns and share findings with others.",
+        solutionOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ ଲେଖି ରଖିଲେ ତଥ୍ୟ ଭୁଲିଯିବାର ସମ୍ଭାବନା କମେ। ଏହା ଫଳାଫଳ ତୁଳନା, ଧାରା ଚିହ୍ନଟ ଓ ଅନ୍ୟମାନଙ୍କ ସହିତ ତଥ୍ୟ ବାଣ୍ଟିବାରେ ସାହାଯ୍ୟ କରେ।"
       }
     ],
 
     activities: [
       {
-        title: "Activity 1: Observe a Plant",
-        titleOr: "କାର୍ଯ୍ୟକଳାପ ୧: ଗଛକୁ ପର୍ଯ୍ୟବେକ୍ଷଣ କର",
-        materials: "A small plant, notebook and pencil.",
-        materialsOr: "ଗୋଟିଏ ଛୋଟ ଗଛ, ଖାତା ଓ ପେନ୍ସିଲ୍।",
+        title: "Activity 1: Observe a Leaf",
+        titleOr: "କାର୍ଯ୍ୟ ୧: ଏକ ପତ୍ରକୁ ପର୍ଯ୍ୟବେକ୍ଷଣ କର",
+        materials: "A fallen leaf, notebook and pencil.",
+        materialsOr: "ଏକ ଝଡ଼ି ପଡ଼ିଥିବା ପତ୍ର, ଖାତା ଓ ପେନସିଲ୍।",
         procedure: [
-          "Observe a plant near your home or school.",
-          "Note the colour and shape of its leaves.",
-          "Count or estimate the number of leaves.",
-          "Observe it again after three days."
+          "Collect a fallen leaf. Do not pluck leaves unnecessarily.",
+          "Observe its colour, shape, size and veins.",
+          "Draw the leaf in your notebook.",
+          "Write at least five observations."
         ],
         procedureOr: [
-          "ଘର ବା ବିଦ୍ୟାଳୟ ପାଖରେ ଥିବା ଗଛକୁ ଦେଖ।",
-          "ପତ୍ରର ରଙ୍ଗ ଓ ଆକାର ଲେଖ।",
-          "ପତ୍ରଗୁଡ଼ିକୁ ଗଣ ବା ଅନୁମାନ କର।",
-          "ତିନି ଦିନ ପରେ ପୁଣି ଦେଖ।"
+          "ଏକ ଝଡ଼ି ପଡ଼ିଥିବା ପତ୍ର ସଂଗ୍ରହ କର। ଅଯଥା ପତ୍ର ଛିଣ୍ଡାଅ ନାହିଁ।",
+          "ଏହାର ରଙ୍ଗ, ଆକାର, ଲମ୍ବ ଓ ଶିରାଗୁଡ଼ିକୁ ଦେଖ।",
+          "ଖାତାରେ ପତ୍ରଟିର ଚିତ୍ର ଆଙ୍କ।",
+          "ଅତି କମରେ ପାଞ୍ଚଟି ପର୍ଯ୍ୟବେକ୍ଷଣ ଲେଖ।"
         ],
-        conclusion: "Observation helps us understand changes in living things.",
-        conclusionOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ ଜୀବଜନ୍ତୁ ଓ ଉଦ୍ଭିଦର ପରିବର୍ତ୍ତନ ବୁଝିବାରେ ସାହାଯ୍ୟ କରେ।"
+        conclusion: "Careful observation helps us identify similarities and differences between objects.",
+        conclusionOr: "ଧ୍ୟାନର ସହିତ ପର୍ଯ୍ୟବେକ୍ଷଣ କଲେ ବସ୍ତୁଗୁଡ଼ିକ ମଧ୍ୟରେ ସମାନତା ଓ ପାର୍ଥକ୍ୟ ଜାଣିପାରିବା।"
       },
       {
-        title: "Activity 2: Does Sunlight Affect Plant Growth?",
-        titleOr: "କାର୍ଯ୍ୟକଳାପ ୨: ସୂର୍ଯ୍ୟାଲୋକ ଗଛର ବୃଦ୍ଧିକୁ ପ୍ରଭାବିତ କରେ କି?",
-        materials: "Two similar potted plants and water.",
-        materialsOr: "ଦୁଇଟି ସମାନ ଟବ୍‌ରେ ଲଗାଯାଇଥିବା ଗଛ ଓ ପାଣି।",
+        title: "Activity 2: Observe Shadows",
+        titleOr: "କାର୍ଯ୍ୟ ୨: ଛାଇକୁ ପର୍ଯ୍ୟବେକ୍ଷଣ କର",
+        materials: "A safe outdoor place, a stick and chalk. Ask an adult for help.",
+        materialsOr: "ଏକ ସୁରକ୍ଷିତ ଖୋଲା ସ୍ଥାନ, ଏକ କାଠି ଓ ଚକ୍। ବୟସ୍କଙ୍କ ସାହାଯ୍ୟ ନିଅ।",
         procedure: [
-          "Keep Plant A in a place receiving sunlight.",
-          "Keep Plant B in a dark place for a short observation period.",
-          "Give both plants similar amounts of water.",
-          "Compare their appearance and record observations."
+          "Place a stick upright in soft ground with adult help.",
+          "Observe its shadow in the morning.",
+          "Observe the shadow again around midday and later in the afternoon.",
+          "Record how the shadow's direction and length change."
         ],
         procedureOr: [
-          "ଗଛ A କୁ ସୂର୍ଯ୍ୟାଲୋକ ମିଳୁଥିବା ସ୍ଥାନରେ ରଖ।",
-          "ଗଛ B କୁ ଅଳ୍ପ ସମୟ ପାଇଁ ଅନ୍ଧାର ସ୍ଥାନରେ ରଖ।",
-          "ଉଭୟ ଗଛକୁ ସମାନ ପରିମାଣରେ ପାଣି ଦିଅ।",
-          "ଦୁଇଟି ଗଛର ଅବସ୍ଥା ତୁଳନା କରି ଲେଖ।"
+          "ବୟସ୍କଙ୍କ ସାହାଯ୍ୟରେ ନରମ ମାଟିରେ ଏକ କାଠିକୁ ସିଧା କରି ରଖ।",
+          "ସକାଳେ ଏହାର ଛାଇକୁ ଦେଖ।",
+          "ମଧ୍ୟାହ୍ନ ଓ ଅପରାହ୍ନରେ ପୁନର୍ବାର ଛାଇକୁ ଦେଖ।",
+          "ଛାଇର ଦିଗ ଓ ଲମ୍ବ କିପରି ବଦଳୁଛି ଲେଖ।"
         ],
-        conclusion: "Sunlight is necessary for healthy plant growth. Do not leave a plant in darkness for a long time.",
-        conclusionOr: "ଗଛର ସୁସ୍ଥ ବୃଦ୍ଧି ପାଇଁ ସୂର୍ଯ୍ୟାଲୋକ ଆବଶ୍ୟକ। ଗଛକୁ ଦୀର୍ଘ ସମୟ ଅନ୍ଧାରରେ ରଖିବା ଉଚିତ ନୁହେଁ।"
+        conclusion: "The direction and length of a shadow change as the apparent position of the Sun changes.",
+        conclusionOr: "ସୂର୍ଯ୍ୟର ଦୃଶ୍ୟମାନ ସ୍ଥିତି ବଦଳିବା ସହିତ ଛାଇର ଦିଗ ଓ ଲମ୍ବ ବଦଳିଥାଏ।"
       }
     ],
 
@@ -195,351 +380,225 @@ Important habits:
       {
         q: "What is science?",
         qOr: "ବିଜ୍ଞାନ କ'ଣ?",
-        a: "Science is the systematic study of the natural world through observation and investigation.",
-        aOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ ଓ ଅନୁସନ୍ଧାନ ମାଧ୍ୟମରେ ପ୍ରାକୃତିକ ଜଗତକୁ ବ୍ୟବସ୍ଥିତ ଭାବରେ ଅଧ୍ୟୟନ କରିବାକୁ ବିଜ୍ଞାନ କୁହାଯାଏ।"
+        a: "Science is the systematic study of the natural world through observation, questions, investigation and evidence.",
+        aOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ, ପ୍ରଶ୍ନ, ଅନୁସନ୍ଧାନ ଓ ପ୍ରମାଣ ମାଧ୍ୟମରେ ପ୍ରାକୃତିକ ଜଗତର ବ୍ୟବସ୍ଥିତ ଅଧ୍ୟୟନକୁ ବିଜ୍ଞାନ କୁହାଯାଏ।"
       },
       {
         q: "What is observation?",
         qOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ କ'ଣ?",
-        a: "Observation means carefully examining something and collecting information about it.",
-        aOr: "କୌଣସି ବିଷୟକୁ ଧ୍ୟାନର ସହିତ ଦେଖି ତଥ୍ୟ ସଂଗ୍ରହ କରିବାକୁ ପର୍ଯ୍ୟବେକ୍ଷଣ କୁହାଯାଏ।"
+        a: "Observation means carefully noticing something and collecting information about it.",
+        aOr: "କୌଣସି ବିଷୟକୁ ଧ୍ୟାନର ସହିତ ଲକ୍ଷ୍ୟ କରି ତାହା ବିଷୟରେ ତଥ୍ୟ ସଂଗ୍ରହ କରିବାକୁ ପର୍ଯ୍ୟବେକ୍ଷଣ କୁହାଯାଏ।"
       },
       {
-        q: "What is an experiment?",
-        qOr: "ପରୀକ୍ଷଣ କ'ଣ?",
-        a: "An experiment is an investigation carried out to test an idea or prediction.",
-        aOr: "କୌଣସି ଧାରଣା ବା ଅନୁମାନକୁ ପରୀକ୍ଷା କରିବା ପାଇଁ କରାଯାଉଥିବା ଅନୁସନ୍ଧାନକୁ ପରୀକ୍ଷଣ କୁହାଯାଏ।"
+        q: "What is a scientific investigation?",
+        qOr: "ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନ କ'ଣ?",
+        a: "It is a planned process of finding answers to questions using observations, experiments and evidence.",
+        aOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ, ପରୀକ୍ଷା ଓ ପ୍ରମାଣ ମାଧ୍ୟମରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଖୋଜିବାର ଯୋଜନାବଦ୍ଧ ପ୍ରକ୍ରିୟାକୁ ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନ କୁହାଯାଏ।"
       },
       {
-        q: "Why is evidence important in science?",
-        qOr: "ବିଜ୍ଞାନରେ ପ୍ରମାଣ କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-        a: "Evidence helps us support or reject an explanation based on actual observations and results.",
-        aOr: "ପ୍ରକୃତ ପର୍ଯ୍ୟବେକ୍ଷଣ ଓ ଫଳାଫଳ ଆଧାରରେ କୌଣସି ବ୍ୟାଖ୍ୟାକୁ ସମର୍ଥନ ବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରିବାରେ ପ୍ରମାଣ ସାହାଯ୍ୟ କରେ।"
+        q: "What is evidence?",
+        qOr: "ପ୍ରମାଣ କ'ଣ?",
+        a: "Evidence is the information or observations collected during an investigation to support an explanation.",
+        aOr: "କୌଣସି ବ୍ୟାଖ୍ୟାକୁ ସମର୍ଥନ କରିବା ପାଇଁ ଅନୁସନ୍ଧାନ ସମୟରେ ସଂଗ୍ରହ କରାଯାଇଥିବା ତଥ୍ୟ ବା ପର୍ଯ୍ୟବେକ୍ଷଣକୁ ପ୍ରମାଣ କୁହାଯାଏ।"
       },
       {
-        q: "Mention two uses of science in everyday life.",
-        qOr: "ଦୈନନ୍ଦିନ ଜୀବନରେ ବିଜ୍ଞାନର ଦୁଇଟି ଉପଯୋଗ ଲେଖ।",
-        a: "Science helps us use electricity and develop medicines for treating diseases.",
-        aOr: "ବିଦ୍ୟୁତ୍ ବ୍ୟବହାର ଓ ରୋଗ ଚିକିତ୍ସା ପାଇଁ ଔଷଧ ତିଆରି କରିବାରେ ବିଜ୍ଞାନ ସାହାଯ୍ୟ କରେ।"
+        q: "Why is safety important during experiments?",
+        qOr: "ପରୀକ୍ଷା ସମୟରେ ସୁରକ୍ଷା କାହିଁକି ଜରୁରୀ?",
+        a: "Safety prevents accidents and injuries and helps us carry out activities responsibly.",
+        aOr: "ସୁରକ୍ଷା ଦୁର୍ଘଟଣା ଓ ଆଘାତକୁ ରୋକେ ଏବଂ ଦାୟିତ୍ୱର ସହିତ କାର୍ଯ୍ୟ କରିବାରେ ସାହାଯ୍ୟ କରେ।"
       }
     ],
 
     longQuestions: [
       {
-        q: "Explain the steps involved in scientific investigation.",
-        qOr: "ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନରେ ଥିବା ପଦକ୍ଷେପଗୁଡ଼ିକ ବ୍ୟାଖ୍ୟା କର।",
-        a: `Scientific investigation commonly involves:
-1. Observation: Carefully examine an event or object.
-2. Question: Identify what needs to be investigated.
-3. Prediction: Suggest a possible explanation or result.
-4. Experiment: Test the prediction.
-5. Recording: Collect and organize the results.
-6. Conclusion: Explain what the evidence shows.
-
-These steps help us investigate questions systematically.`,
-        aOr: `ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନର ସାଧାରଣ ପଦକ୍ଷେପଗୁଡ଼ିକ ହେଲା:
-୧. ପର୍ଯ୍ୟବେକ୍ଷଣ: ଘଟଣା ବା ବସ୍ତୁକୁ ଧ୍ୟାନରେ ଦେଖିବା।
-୨. ପ୍ରଶ୍ନ: କ'ଣ ଯାଞ୍ଚ କରିବାକୁ ହେବ ତାହା ନିର୍ଦ୍ଧାରଣ।
-୩. ଅନୁମାନ: ସମ୍ଭାବ୍ୟ ଫଳାଫଳ ବିଷୟରେ ଭାବିବା।
-୪. ପରୀକ୍ଷଣ: ଅନୁମାନକୁ ପରୀକ୍ଷା କରିବା।
-୫. ତଥ୍ୟ ଲେଖିବା: ଫଳାଫଳ ସଂଗ୍ରହ ଓ ସଜାଇବା।
-୬. ନିଷ୍କର୍ଷ: ପ୍ରମାଣ ଆଧାରରେ ଫଳାଫଳ ବ୍ୟାଖ୍ୟା କରିବା।`
+        q: "Explain the steps involved in a scientific investigation with an example.",
+        qOr: "ଏକ ଉଦାହରଣ ସହିତ ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନର ପଦକ୍ଷେପଗୁଡ଼ିକ ବୁଝାଅ।",
+        a: "A scientific investigation involves observation, asking a question, making a prediction, investigating, recording results, analysing evidence and drawing a conclusion. For example, to find out whether seeds need water to germinate, we can compare similar seeds kept moist and dry. We record what happens and draw a conclusion from the observations.",
+        aOr: "ବୈଜ୍ଞାନିକ ଅନୁସନ୍ଧାନରେ ପର୍ଯ୍ୟବେକ୍ଷଣ, ପ୍ରଶ୍ନ ପଚାରିବା, ପୂର୍ବାନୁମାନ, ଅନୁସନ୍ଧାନ, ଫଳାଫଳ ଲେଖିବା, ପ୍ରମାଣ ବିଶ୍ଳେଷଣ ଓ ନିଷ୍କର୍ଷ ନେବା ଅନ୍ତର୍ଭୁକ୍ତ। ଉଦାହରଣ ସ୍ୱରୂପ, ମଞ୍ଜି ଅଙ୍କୁରିତ ହେବା ପାଇଁ ପାଣି ଆବଶ୍ୟକ କି ନାହିଁ ଜାଣିବାକୁ ଆମେ ଓଦା ଓ ଶୁଖିଲା ଅବସ୍ଥାରେ ରଖାଯାଇଥିବା ସମାନ ମଞ୍ଜିକୁ ତୁଳନା କରିପାରିବା। ଯାହା ଘଟେ ତାହା ଲେଖି ପର୍ଯ୍ୟବେକ୍ଷଣ ଆଧାରରେ ନିଷ୍କର୍ଷ ନେଇପାରିବା।"
       },
       {
-        q: "Describe the importance of science in daily life with examples.",
-        qOr: "ଉଦାହରଣ ସହିତ ଦୈନନ୍ଦିନ ଜୀବନରେ ବିଜ୍ଞାନର ଗୁରୁତ୍ୱ ବର୍ଣ୍ଣନା କର।",
-        a: `Science improves our quality of life in many ways:
-- Electricity provides light and operates appliances.
-- Medical science helps prevent and treat diseases.
-- Agricultural science improves farming methods.
-- Transport technology makes travel easier.
-- Communication technology connects people.
-- Weather science helps predict natural conditions.`,
-        aOr: `ବିଜ୍ଞାନ ବିଭିନ୍ନ ଉପାୟରେ ଆମ ଜୀବନକୁ ଉନ୍ନତ କରେ:
-- ବିଦ୍ୟୁତ୍ ଆଲୋକ ଓ ଉପକରଣ ଚଳାଇବାରେ ସାହାଯ୍ୟ କରେ।
-- ଚିକିତ୍ସା ବିଜ୍ଞାନ ରୋଗ ପ୍ରତିରୋଧ ଓ ଚିକିତ୍ସା କରେ।
-- କୃଷି ବିଜ୍ଞାନ ଚାଷ ପଦ୍ଧତିକୁ ଉନ୍ନତ କରେ।
-- ପରିବହନ ପ୍ରଯୁକ୍ତି ଯାତ୍ରାକୁ ସହଜ କରେ।
-- ଯୋଗାଯୋଗ ପ୍ରଯୁକ୍ତି ଲୋକମାନଙ୍କୁ ଯୋଡ଼େ।
-- ପାଣିପାଗ ବିଜ୍ଞାନ ପ୍ରାକୃତିକ ପରିସ୍ଥିତିର ପୂର୍ବାନୁମାନ କରେ।`
+        q: "Describe how science is useful in everyday life. Give examples.",
+        qOr: "ଦୈନନ୍ଦିନ ଜୀବନରେ ବିଜ୍ଞାନ କିପରି ଉପଯୋଗୀ ତାହା ଉଦାହରଣ ସହିତ ବର୍ଣ୍ଣନା କର।",
+        a: "Science is useful in homes, schools, transport and healthcare. Refrigerators preserve food, pressure cookers help cook food, vehicles use scientific principles to move, thermometers measure temperature and X-ray machines help doctors examine bones. Science improves comfort, safety and quality of life.",
+        aOr: "ବିଜ୍ଞାନ ଘର, ବିଦ୍ୟାଳୟ, ଯାତାୟାତ ଓ ସ୍ୱାସ୍ଥ୍ୟସେବାରେ ଉପଯୋଗୀ। ରେଫ୍ରିଜରେଟର ଖାଦ୍ୟ ସଂରକ୍ଷଣ କରେ, ପ୍ରେସର କୁକର ଖାଦ୍ୟ ରାନ୍ଧିବାରେ ସାହାଯ୍ୟ କରେ, ଗାଡ଼ି ବୈଜ୍ଞାନିକ ନିୟମରେ ଚାଲେ, ଥର୍ମୋମିଟର ତାପମାତ୍ରା ମାପେ ଓ ଏକ୍ସ-ରେ ଯନ୍ତ୍ର ଡାକ୍ତରଙ୍କୁ ହାଡ଼ ପରୀକ୍ଷାରେ ସାହାଯ୍ୟ କରେ। ବିଜ୍ଞାନ ଆମ ଜୀବନକୁ ଅଧିକ ସୁବିଧାଜନକ ଓ ସୁରକ୍ଷିତ କରେ।"
       }
     ],
 
     mcqs: [
       {
         question: "Science is mainly based on:",
-        options: ["Rumours", "Observation and evidence", "Guessing only", "Stories"],
+        options: ["Guesswork", "Evidence and observation", "Stories", "Rumours"],
         answer: 1,
-        explanation: "Science uses observations, investigation and evidence."
+        explanation: "Science uses observations, investigations and evidence."
       },
       {
-        question: "Which is an example of science in daily life?",
-        options: ["Using an electric fan", "Reading a poem", "Drawing a picture", "Singing a song"],
+        question: "Which of these is an example of observation?",
+        options: ["Imagining a colour", "Carefully noting leaf shape", "Making up a story", "Ignoring a result"],
+        answer: 1,
+        explanation: "Carefully noticing the shape of a leaf is observation."
+      },
+      {
+        question: "What should we do after observing something interesting?",
+        options: ["Ask a question", "Forget it", "Change the result", "Stop thinking"],
         answer: 0,
-        explanation: "An electric fan works using electricity and scientific principles."
+        explanation: "Questions help us investigate what we observe."
       },
       {
-        question: "What should a scientist do after making a prediction?",
-        options: ["Ignore it", "Test it", "Forget it", "Copy it"],
+        question: "A prediction is:",
+        options: ["A final proof", "A possible expected result", "A measurement tool", "A conclusion"],
         answer: 1,
-        explanation: "A prediction should be tested through an investigation."
+        explanation: "A prediction suggests what may happen and needs checking."
       },
       {
-        question: "What is collected during an experiment?",
-        options: ["Rumours", "Evidence and observations", "Stories", "Opinions only"],
+        question: "Which instrument measures temperature?",
+        options: ["Ruler", "Thermometer", "Compass", "Magnifying glass"],
         answer: 1,
-        explanation: "Experiments produce observations and evidence."
+        explanation: "A thermometer is used to measure temperature."
       },
       {
-        question: "A scientific conclusion should be based on:",
-        options: ["Evidence", "Rumours", "Guesswork only", "Imagination only"],
-        answer: 0,
-        explanation: "Scientific conclusions are based on evidence."
-      },
-      {
-        question: "Which of these helps doctors treat diseases?",
-        options: ["Medical science", "Painting", "Music", "Sports"],
-        answer: 0,
-        explanation: "Medical science supports disease diagnosis and treatment."
-      },
-      {
-        question: "What is the first step in the scientific investigation example taught here?",
-        options: ["Conclusion", "Observation", "Final answer", "Publication"],
+        question: "What is evidence?",
+        options: ["A rumour", "Collected information", "A random guess", "An unsupported opinion"],
         answer: 1,
-        explanation: "Investigation commonly begins by observing something."
+        explanation: "Evidence is information collected during an investigation."
+      },
+      {
+        question: "Why do scientists repeat experiments?",
+        options: ["To waste time", "To check reliability", "To change facts", "To avoid recording"],
+        answer: 1,
+        explanation: "Repeating experiments helps check whether results are reliable."
       },
       {
         question: "Which quality is important for a scientist?",
-        options: ["Curiosity", "Refusing to ask questions", "Ignoring evidence", "Never correcting mistakes"],
-        answer: 0,
-        explanation: "Curiosity encourages questions and investigation."
+        options: ["Carelessness", "Dishonesty", "Curiosity", "Impatience"],
+        answer: 2,
+        explanation: "Curiosity encourages questions and learning."
       },
       {
-        question: "Which technology helps us communicate over long distances?",
-        options: ["Mobile phones", "A stone", "A wooden chair", "A notebook"],
-        answer: 0,
-        explanation: "Mobile phones and communication networks connect people."
+        question: "Which action is unsafe?",
+        options: ["Following instructions", "Washing hands", "Touching electrical sockets", "Recording results"],
+        answer: 2,
+        explanation: "Electrical sockets should never be touched."
       },
       {
-        question: "What does a conclusion explain?",
-        options: ["What the results show", "Only the question", "A random guess", "A new rumour"],
+        question: "A conclusion should be based on:",
+        options: ["Evidence", "Rumours", "Guessing only", "Popularity"],
         answer: 0,
-        explanation: "A conclusion explains the meaning of the investigation results."
+        explanation: "Scientific conclusions must be supported by evidence."
       }
     ],
 
     revisionPoints: [
-      "Science helps us understand the natural world.",
-      "Observation means carefully examining something.",
-      "Scientific questions encourage investigation.",
-      "Experiments help test ideas and predictions.",
+      "Science is the systematic study of the natural world.",
+      "Observation means carefully noticing and collecting information.",
+      "Scientists ask questions to understand things around them.",
+      "Predictions must be checked through investigation.",
+      "Experiments help answer scientific questions.",
       "Evidence supports scientific explanations.",
-      "Scientific conclusions are based on results.",
-      "Science is useful in medicine, farming, transport and communication.",
-      "Curiosity and logical thinking are important scientific habits."
+      "Conclusions should be based on observations and evidence.",
+      "Scientific thinking requires curiosity, honesty and patience.",
+      "Safety rules must be followed during all activities."
     ],
 
     vocabulary: [
       { en: "Science", or: "ବିଜ୍ଞାନ" },
       { en: "Observation", or: "ପର୍ଯ୍ୟବେକ୍ଷଣ" },
       { en: "Investigation", or: "ଅନୁସନ୍ଧାନ" },
-      { en: "Experiment", or: "ପରୀକ୍ଷଣ" },
+      { en: "Experiment", or: "ପରୀକ୍ଷା" },
       { en: "Evidence", or: "ପ୍ରମାଣ" },
-      { en: "Prediction", or: "ଅନୁମାନ" },
+      { en: "Prediction", or: "ପୂର୍ବାନୁମାନ" },
       { en: "Conclusion", or: "ନିଷ୍କର୍ଷ" },
-      { en: "Curiosity", or: "ଉତ୍ସୁକତା" }
+      { en: "Scientific attitude", or: "ବୈଜ୍ଞାନିକ ମନୋଭାବ" }
     ]
   },
-  
-{
-  id: "science-chapter-2",
-  chapter: 2,
-  title: "Diversity in the Living World",
-  odiaTitle: "ଜୀବଜଗତର ବିବିଧତା",
 
-  learningObjectives: [
-    "Understand the meaning of diversity in living organisms.",
-    "Identify similarities and differences among plants and animals.",
-    "Understand the meaning of habitat.",
-    "Differentiate between terrestrial and aquatic habitats.",
-    "Learn how organisms adapt to their surroundings.",
-    "Understand basic ways of grouping living organisms."
-  ],
+  // =========================================================
+  // CHAPTER 2: DIVERSITY IN THE LIVING WORLD
+  // =========================================================
 
-  introduction: {
-    en: `Our planet Earth is home to millions of different living organisms. We see trees, grasses, birds, insects, fish, elephants and many other forms of life.
+  {
+    id: "science-chapter-2",
+    chapter: 2,
+    title: "Diversity in the Living World",
+    odiaTitle: "ଜୀବଜଗତର ବିବିଧତା",
 
-These organisms differ in their size, shape, colour, structure, food habits and habitats. Some are very small, while others are very large.
+    learningObjectives: [
+      "Understand the meaning of diversity in living organisms.",
+      "Identify common features of living things.",
+      "Understand different habitats and adaptations.",
+      "Classify plants according to their structure.",
+      "Recognise differences among animals.",
+      "Understand the importance of biodiversity and conservation."
+    ],
 
-The variety of living organisms found on Earth is called biodiversity or biological diversity. Studying this diversity helps us understand and protect nature.`,
-    or: `ଆମ ପୃଥିବୀ ଅସଂଖ୍ୟ ପ୍ରକାରର ଜୀବଜନ୍ତୁ ଓ ଉଦ୍ଭିଦଙ୍କର ବାସସ୍ଥାନ ଅଟେ। ଆମେ ଗଛ, ଘାସ, ପକ୍ଷୀ, କୀଟପତଙ୍ଗ, ମାଛ, ହାତୀ ଓ ଅନେକ ପ୍ରକାରର ଜୀବ ଦେଖୁ।
+    introduction: {
+      en: `Look around you. You may see trees, grass, flowers, birds, ants, butterflies, dogs and many other living things.
 
-ଏହି ଜୀବମାନେ ଆକାର, ଆକୃତି, ରଙ୍ଗ, ଗଠନ, ଖାଦ୍ୟ ଅଭ୍ୟାସ ଓ ବାସସ୍ଥାନରେ ପରସ୍ପରଠାରୁ ଭିନ୍ନ। କେତେକ ଜୀବ ବହୁତ ଛୋଟ ହୋଇଥିବାବେଳେ ଅନ୍ୟ କେତେକ ବହୁତ ବଡ଼।
+Are all these organisms the same? Certainly not!
 
-ପୃଥିବୀରେ ଦେଖାଯାଉଥିବା ବିଭିନ୍ନ ପ୍ରକାରର ଜୀବଙ୍କ ସମୁଦାୟକୁ ଜୈବ ବିବିଧତା କୁହାଯାଏ। ଏହାର ଅଧ୍ୟୟନ ଆମକୁ ପ୍ରକୃତିକୁ ବୁଝିବା ଓ ସୁରକ୍ଷା କରିବାରେ ସାହାଯ୍ୟ କରେ।`
-  },
+A mango tree is different from a rose plant. A fish is different from a bird. An elephant is different from an ant. Yet all of them are living organisms.
 
-  concepts: [
-    {
-      heading: "1. What is Diversity?",
-      headingOr: "୧. ବିବିଧତା କ'ଣ?",
-      en: `Diversity means the variety or differences found among living organisms.
+The great variety of living organisms found on Earth is called biodiversity.
 
-For example:
-- A mango tree and a rose plant are both plants, but they look different.
-- A butterfly and an elephant are both animals, but their sizes and structures are different.
-- A fish lives in water, whereas a camel is adapted to live in deserts.
+Some organisms live on land, some live in water, and others can live in more than one environment. Their bodies and habits are suited to the places where they live.
 
-Living organisms show diversity in:
-1. Size and shape.
-2. Colour and body structure.
-3. Food habits.
-4. Habitats.
-5. Methods of movement.
+In this chapter, we will explore the wonderful variety of plants and animals and understand how they survive in different surroundings.`,
+      or: `ତୁମ ଚାରିପାଖକୁ ଦେଖ। ତୁମେ ଗଛ, ଘାସ, ଫୁଲ, ପକ୍ଷୀ, ପିମ୍ପୁଡ଼ି, ପ୍ରଜାପତି, କୁକୁର ଓ ଅନ୍ୟାନ୍ୟ ଜୀବ ଦେଖିପାରିବ।
 
-Biodiversity is important because every organism plays a role in maintaining the balance of nature.`,
-      or: `ବିବିଧତା ଅର୍ଥ ଜୀବମାନଙ୍କ ମଧ୍ୟରେ ଥିବା ବିଭିନ୍ନ ପ୍ରକାରର ଭିନ୍ନତା।
+ଏହି ସମସ୍ତ ଜୀବ କ'ଣ ଏକାପରି? ନିଶ୍ଚୟ ନୁହେଁ!
 
-ଉଦାହରଣ:
-- ଆମ୍ବ ଗଛ ଓ ଗୋଲାପ ଗଛ ଉଭୟ ଉଦ୍ଭିଦ, କିନ୍ତୁ ସେମାନଙ୍କର ଆକୃତି ଭିନ୍ନ।
-- ପ୍ରଜାପତି ଓ ହାତୀ ଉଭୟ ପ୍ରାଣୀ, କିନ୍ତୁ ସେମାନଙ୍କର ଆକାର ଓ ଶରୀର ଗଠନ ଭିନ୍ନ।
-- ମାଛ ପାଣିରେ ରହେ, କିନ୍ତୁ ଓଟ ମରୁଭୂମିରେ ରହିବାକୁ ଅନୁକୂଳିତ।
+ଆମ୍ବ ଗଛ ଗୋଲାପ ଗଛଠାରୁ ଭିନ୍ନ। ମାଛ ପକ୍ଷୀଠାରୁ ଭିନ୍ନ। ହାତୀ ପିମ୍ପୁଡ଼ିଠାରୁ ଭିନ୍ନ। ତଥାପି ଏମାନେ ସମସ୍ତେ ଜୀବ।
 
-ଜୀବମାନଙ୍କ ମଧ୍ୟରେ ନିମ୍ନଲିଖିତ ବିଷୟରେ ବିବିଧତା ଦେଖାଯାଏ:
-୧. ଆକାର ଓ ଆକୃତି।
-୨. ରଙ୍ଗ ଓ ଶରୀର ଗଠନ।
-୩. ଖାଦ୍ୟ ଅଭ୍ୟାସ।
-୪. ବାସସ୍ଥାନ।
-୫. ଚଳପ୍ରଚଳ ପଦ୍ଧତି।
+ପୃଥିବୀରେ ମିଳୁଥିବା ବିଭିନ୍ନ ପ୍ରକାରର ଜୀବମାନଙ୍କର ବିପୁଳ ବିବିଧତାକୁ ଜୈବ ବିବିଧତା କୁହାଯାଏ।
 
-ପ୍ରକୃତିର ସନ୍ତୁଳନ ରକ୍ଷା କରିବାରେ ପ୍ରତ୍ୟେକ ଜୀବର ଭୂମିକା ରହିଛି।`
+କେତେକ ଜୀବ ସ୍ଥଳଭାଗରେ, କେତେକ ଜଳରେ ଏବଂ ଅନ୍ୟ କେତେକ ଏକାଧିକ ପରିବେଶରେ ବାସ କରନ୍ତି। ସେମାନଙ୍କର ଶରୀର ଓ ଅଭ୍ୟାସ ସେମାନଙ୍କ ବାସସ୍ଥାନ ଅନୁଯାୟୀ ଗଠିତ ହୋଇଥାଏ।
+
+ଏହି ଅଧ୍ୟାୟରେ ଆମେ ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀମାନଙ୍କର ଅଦ୍ଭୁତ ବିବିଧତା ଏବଂ ସେମାନେ କିପରି ଭିନ୍ନ ପରିବେଶରେ ବଞ୍ଚନ୍ତି ତାହା ଜାଣିବା।`
     },
 
-    {
-      heading: "2. Plants and Their Diversity",
-      headingOr: "୨. ଉଦ୍ଭିଦ ଓ ସେମାନଙ୍କର ବିବିଧତା",
-      en: `Plants are living organisms that generally prepare their own food using sunlight, water and carbon dioxide through photosynthesis.
+    concepts: [
+      {
+        heading: "1. Diversity in Living Organisms",
+        headingOr: "୧. ଜୀବମାନଙ୍କ ମଧ୍ୟରେ ବିବିଧତା",
+        en: `Diversity means variety or differences.
 
-Plants differ in size, shape, stem structure and habitat.
+Living organisms differ in:
+- Size: An elephant is large, while an ant is tiny.
+- Shape: Plants and animals have different body shapes.
+- Colour: Flowers, leaves, birds and insects show many colours.
+- Habitat: Some organisms live on land, others in water.
+- Food habits: Some animals eat plants, some eat other animals, and some eat both.
+- Movement: Birds fly, fish swim, snakes crawl and humans walk.
 
-Some common groups of plants are:
+Despite these differences, living organisms share some common characteristics. They need resources such as food and water, grow, respond to their surroundings and carry out life processes.
 
-1. Herbs:
-Small plants with soft, green stems.
-Examples: Mint, coriander and spinach.
+Because there are so many kinds of organisms, scientists organise them into groups. This is called classification.
 
-2. Shrubs:
-Medium-sized plants with hard, woody stems and branches near the base.
-Examples: Rose and hibiscus.
+Classification makes it easier to study, compare and identify organisms.`,
+        or: `ବିବିଧତାର ଅର୍ଥ ହେଉଛି ବିଭିନ୍ନତା ବା ପାର୍ଥକ୍ୟ।
 
-3. Trees:
-Large and tall plants with a strong woody trunk.
-Examples: Mango, neem and banyan.
+ଜୀବମାନଙ୍କ ମଧ୍ୟରେ ଭିନ୍ନତା ଦେଖାଯାଏ:
+- ଆକାର: ହାତୀ ବଡ଼, କିନ୍ତୁ ପିମ୍ପୁଡ଼ି ବହୁତ ଛୋଟ।
+- ଆକୃତି: ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀମାନଙ୍କର ଶରୀରର ଆକୃତି ଭିନ୍ନ।
+- ରଙ୍ଗ: ଫୁଲ, ପତ୍ର, ପକ୍ଷୀ ଓ କୀଟପତଙ୍ଗରେ ବିଭିନ୍ନ ରଙ୍ଗ ଦେଖାଯାଏ।
+- ବାସସ୍ଥାନ: କେତେକ ଜୀବ ସ୍ଥଳଭାଗରେ ଓ ଅନ୍ୟମାନେ ଜଳରେ ରହନ୍ତି।
+- ଖାଦ୍ୟ ଅଭ୍ୟାସ: କେତେକ ପ୍ରାଣୀ ଉଦ୍ଭିଦ ଖାଆନ୍ତି, କେତେକ ଅନ୍ୟ ପ୍ରାଣୀଙ୍କୁ ଖାଆନ୍ତି ଓ କେତେକ ଉଭୟ ଖାଆନ୍ତି।
+- ଗତି: ପକ୍ଷୀ ଉଡ଼ନ୍ତି, ମାଛ ପହଁରନ୍ତି, ସାପ ଗୁରୁଣ୍ଡନ୍ତି ଓ ମଣିଷ ଚାଲନ୍ତି।
 
-4. Climbers:
-Plants with weak stems that need support to grow upwards.
-Examples: Pea plant and grapevine.
+ଏହି ପାର୍ଥକ୍ୟ ସତ୍ତ୍ୱେ ଜୀବମାନଙ୍କ ମଧ୍ୟରେ କିଛି ସାଧାରଣ ଲକ୍ଷଣ ରହିଛି। ସେମାନଙ୍କୁ ଖାଦ୍ୟ ଓ ପାଣି ଭଳି ଆବଶ୍ୟକ ସମ୍ବଳ ଦରକାର, ସେମାନେ ବଢ଼ନ୍ତି, ପରିବେଶକୁ ପ୍ରତିକ୍ରିୟା ଦିଅନ୍ତି ଏବଂ ଜୀବନ ପ୍ରକ୍ରିୟା ସମ୍ପାଦନ କରନ୍ତି।
 
-5. Creepers:
-Plants with weak stems that spread along the ground.
-Examples: Pumpkin and watermelon.
+ଜୀବମାନଙ୍କର ସଂଖ୍ୟା ଓ ପ୍ରକାର ବହୁତ ଅଧିକ ଥିବାରୁ ବୈଜ୍ଞାନିକମାନେ ସେମାନଙ୍କୁ ବିଭିନ୍ନ ଦଳରେ ସଜାନ୍ତି। ଏହାକୁ ଶ୍ରେଣୀବିଭାଗ କୁହାଯାଏ।
 
-These groups help us understand differences in plant growth and structure.`,
-      or: `ଉଦ୍ଭିଦ ହେଉଛନ୍ତି ଜୀବ। ସେମାନେ ସାଧାରଣତଃ ସୂର୍ଯ୍ୟାଲୋକ, ପାଣି ଓ ଅଙ୍ଗାରକାମ୍ଳ ବ୍ୟବହାର କରି ଆଲୋକ ସଂଶ୍ଳେଷଣ ପ୍ରକ୍ରିୟାରେ ନିଜର ଖାଦ୍ୟ ପ୍ରସ୍ତୁତ କରନ୍ତି।
+ଶ୍ରେଣୀବିଭାଗ ଦ୍ୱାରା ଜୀବମାନଙ୍କୁ ଅଧ୍ୟୟନ, ତୁଳନା ଓ ଚିହ୍ନଟ କରିବା ସହଜ ହୁଏ।`
+      },
+      {
+        heading: "2. Habitats: Where Organisms Live",
+        headingOr: "୨. ବାସସ୍ଥାନ: ଜୀବମାନେ କେଉଁଠି ରହନ୍ତି",
+        en: `A habitat is the natural place where an organism lives and gets the conditions it needs to survive.
 
-ଉଦ୍ଭିଦମାନେ ଆକାର, ଆକୃତି, କାଣ୍ଡର ଗଠନ ଓ ବାସସ୍ଥାନରେ ଭିନ୍ନ ହୋଇଥାନ୍ତି।
+Habitats can be broadly grouped into two types.
 
-ଉଦ୍ଭିଦର କେତେକ ସାଧାରଣ ଶ୍ରେଣୀ:
-
-୧. ଶାକୀୟ ଉଦ୍ଭିଦ:
-ଛୋଟ ଓ ନରମ ସବୁଜ କାଣ୍ଡ ଥିବା ଗଛ।
-ଉଦାହରଣ: ପୋଦିନା, ଧନିଆ ଓ ପାଳଙ୍ଗ।
-
-୨. ଗୁଳ୍ମ:
-ମଧ୍ୟମ ଆକାରର କାଠିଆ କାଣ୍ଡ ଓ ତଳଭାଗରୁ ଶାଖା ବାହାରୁଥିବା ଗଛ।
-ଉଦାହରଣ: ଗୋଲାପ ଓ ମନ୍ଦାର।
-
-୩. ବୃକ୍ଷ:
-ମଜବୁତ କାଠିଆ ଗଣ୍ଡି ଥିବା ବଡ଼ ଓ ଉଚ୍ଚ ଗଛ।
-ଉଦାହରଣ: ଆମ୍ବ, ନିମ୍ବ ଓ ବରଗଛ।
-
-୪. ଆରୋହୀ ଉଦ୍ଭିଦ:
-ଦୁର୍ବଳ କାଣ୍ଡ ଥିବାରୁ ଉପରକୁ ବଢ଼ିବା ପାଇଁ ଆଧାର ଆବଶ୍ୟକ।
-ଉଦାହରଣ: ମଟର ଗଛ ଓ ଅଙ୍ଗୁର ଲତା।
-
-୫. ଭୂମିସର୍ପୀ ଉଦ୍ଭିଦ:
-ଦୁର୍ବଳ କାଣ୍ଡ ଥିବାରୁ ଭୂମି ଉପରେ ବିସ୍ତାର ହୋଇ ବଢ଼ନ୍ତି।
-ଉଦାହରଣ: କଖାରୁ ଓ ତରଭୁଜ।`
-    },
-
-    {
-      heading: "3. Animals and Their Diversity",
-      headingOr: "୩. ପ୍ରାଣୀ ଓ ସେମାନଙ୍କର ବିବିଧତା",
-      en: `Animals are living organisms that obtain food from plants or other animals.
-
-Animals show differences in body structure, size, movement, food habits and habitats.
-
-Based on the food they eat, animals can be grouped as:
-
-1. Herbivores:
-Animals that mainly eat plants.
-Examples: Cow, deer and elephant.
-
-2. Carnivores:
-Animals that mainly eat other animals.
-Examples: Lion, tiger and eagle.
-
-3. Omnivores:
-Animals that eat both plants and animals.
-Examples: Humans, bears and crows.
-
-Animals also move in different ways:
-- Fish swim.
-- Birds fly.
-- Snakes crawl.
-- Deer walk and run.
-- Frogs can jump and swim.
-
-Different body structures help animals perform these activities.`,
-      or: `ପ୍ରାଣୀମାନେ ହେଉଛନ୍ତି ଜୀବ, ଯେଉଁମାନେ ଉଦ୍ଭିଦ ବା ଅନ୍ୟ ପ୍ରାଣୀଙ୍କଠାରୁ ଖାଦ୍ୟ ପାଆନ୍ତି।
-
-ପ୍ରାଣୀମାନଙ୍କର ଶରୀର ଗଠନ, ଆକାର, ଚଳପ୍ରଚଳ, ଖାଦ୍ୟ ଅଭ୍ୟାସ ଓ ବାସସ୍ଥାନ ଭିନ୍ନ ହୋଇଥାଏ।
-
-ଖାଦ୍ୟ ଅଭ୍ୟାସ ଆଧାରରେ ପ୍ରାଣୀମାନଙ୍କୁ ଏହିପରି ବିଭାଗ କରାଯାଏ:
-
-୧. ତୃଣଭୋଜୀ:
-ଯେଉଁ ପ୍ରାଣୀମାନେ ମୁଖ୍ୟତଃ ଉଦ୍ଭିଦ ଖାଆନ୍ତି।
-ଉଦାହରଣ: ଗାଈ, ହରିଣ ଓ ହାତୀ।
-
-୨. ମାଂସାହାରୀ:
-ଯେଉଁ ପ୍ରାଣୀମାନେ ମୁଖ୍ୟତଃ ଅନ୍ୟ ପ୍ରାଣୀଙ୍କୁ ଖାଆନ୍ତି।
-ଉଦାହରଣ: ସିଂହ, ବାଘ ଓ ଉତ୍କ୍ରୋଶ।
-
-୩. ସର୍ବଭୋଜୀ:
-ଯେଉଁ ପ୍ରାଣୀମାନେ ଉଭୟ ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀଜ ଖାଦ୍ୟ ଖାଆନ୍ତି।
-ଉଦାହରଣ: ମଣିଷ, ଭାଲୁ ଓ କାଉ।
-
-ପ୍ରାଣୀମାନେ ବିଭିନ୍ନ ଉପାୟରେ ଚଳପ୍ରଚଳ କରନ୍ତି:
-- ମାଛ ପହଁରେ।
-- ପକ୍ଷୀ ଉଡ଼େ।
-- ସାପ ଘୁଷୁରି ଚାଲେ।
-- ହରିଣ ଚାଲେ ଓ ଦୌଡ଼େ।
-- ବେଙ୍ଗ ଡେଇଁପାରେ ଓ ପହଁରିପାରେ।
-
-ଶରୀରର ବିଭିନ୍ନ ଗଠନ ଏହି କାର୍ଯ୍ୟଗୁଡ଼ିକରେ ସାହାଯ୍ୟ କରେ।`
-    },
-
-    {
-      heading: "4. Habitats of Living Organisms",
-      headingOr: "୪. ଜୀବମାନଙ୍କର ବାସସ୍ଥାନ",
-      en: `A habitat is the natural place where an organism lives and obtains the conditions it needs for survival.
-
-A habitat provides food, water, air, shelter and suitable conditions.
-
-Two broad types of habitats are:
-
-1. Terrestrial habitats:
-These are habitats found on land.
+A. Terrestrial habitats:
+These are land-based habitats.
 Examples:
 - Forests
 - Deserts
@@ -547,8 +606,10 @@ Examples:
 - Mountains
 - Polar regions
 
-2. Aquatic habitats:
-These are habitats found in water.
+A camel lives in desert conditions. A tiger may live in forests. A yak is suited to cold mountainous regions.
+
+B. Aquatic habitats:
+These are water-based habitats.
 Examples:
 - Ponds
 - Lakes
@@ -556,15 +617,17 @@ Examples:
 - Seas
 - Oceans
 
-Some organisms live mainly on land, some in water, and others can live in both environments during different stages of life.`,
-      or: `ବାସସ୍ଥାନ ହେଉଛି ସେହି ପ୍ରାକୃତିକ ସ୍ଥାନ ଯେଉଁଠାରେ ଗୋଟିଏ ଜୀବ ରହେ ଓ ବଞ୍ଚିବା ପାଇଁ ଆବଶ୍ୟକ ସୁବିଧା ପାଏ।
+Fish live in water. Lotus plants grow in ponds. Some organisms live in both water and on land during different stages of their lives.
 
-ବାସସ୍ଥାନରୁ ଜୀବମାନେ ଖାଦ୍ୟ, ପାଣି, ବାୟୁ, ଆଶ୍ରୟ ଓ ଉପଯୁକ୍ତ ପରିସ୍ଥିତି ପାଆନ୍ତି।
+The habitat provides organisms with food, water, shelter and suitable conditions.
 
-ବାସସ୍ଥାନର ଦୁଇଟି ବଡ଼ ପ୍ରକାର:
+Different organisms need different habitats. A fish cannot normally survive for long outside water, while many land animals cannot live permanently underwater.`,
+        or: `ବାସସ୍ଥାନ ହେଉଛି ଏକ ପ୍ରାକୃତିକ ସ୍ଥାନ ଯେଉଁଠାରେ ଜୀବ ବାସ କରେ ଓ ବଞ୍ଚିବା ପାଇଁ ଆବଶ୍ୟକ ପରିବେଶ ପାଏ।
 
-୧. ସ୍ଥଳଜ ବାସସ୍ଥାନ:
-ସ୍ଥଳଭାଗରେ ଥିବା ବାସସ୍ଥାନ।
+ବାସସ୍ଥାନକୁ ମୁଖ୍ୟତଃ ଦୁଇ ପ୍ରକାରରେ ବିଭକ୍ତ କରାଯାଏ।
+
+କ. ସ୍ଥଳଜ ବାସସ୍ଥାନ:
+ଏଗୁଡ଼ିକ ହେଉଛି ସ୍ଥଳଭାଗରେ ଥିବା ବାସସ୍ଥାନ।
 ଉଦାହରଣ:
 - ଜଙ୍ଗଲ
 - ମରୁଭୂମି
@@ -572,8 +635,10 @@ Some organisms live mainly on land, some in water, and others can live in both e
 - ପର୍ବତ
 - ମେରୁ ଅଞ୍ଚଳ
 
-୨. ଜଳଜ ବାସସ୍ଥାନ:
-ଜଳରେ ଥିବା ବାସସ୍ଥାନ।
+ଓଟ ମରୁଭୂମିରେ ବାସ କରେ। ବାଘ ଜଙ୍ଗଲରେ ବାସ କରିପାରେ। ଯାକ୍ ଥଣ୍ଡା ପର୍ବତୀୟ ଅଞ୍ଚଳ ପାଇଁ ଉପଯୁକ୍ତ।
+
+ଖ. ଜଳଜ ବାସସ୍ଥାନ:
+ଏଗୁଡ଼ିକ ହେଉଛି ଜଳରେ ଥିବା ବାସସ୍ଥାନ।
 ଉଦାହରଣ:
 - ପୋଖରୀ
 - ହ୍ରଦ
@@ -581,454 +646,475 @@ Some organisms live mainly on land, some in water, and others can live in both e
 - ସମୁଦ୍ର
 - ମହାସାଗର
 
-କେତେକ ଜୀବ ମୁଖ୍ୟତଃ ସ୍ଥଳଭାଗରେ, କେତେକ ଜଳରେ ଓ ଅନ୍ୟ କେତେକ ଜୀବନର ବିଭିନ୍ନ ଅବସ୍ଥାରେ ଉଭୟ ପରିବେଶରେ ରହିପାରନ୍ତି।`
-    },
+ମାଛ ଜଳରେ ବାସ କରେ। ପଦ୍ମ ଗଛ ପୋଖରୀରେ ବଢ଼େ। କେତେକ ଜୀବ ଜୀବନର ଭିନ୍ନ ଅବସ୍ଥାରେ ଜଳ ଓ ସ୍ଥଳ ଉଭୟରେ ରହନ୍ତି।
 
-    {
-      heading: "5. Adaptations in Living Organisms",
-      headingOr: "୫. ଜୀବମାନଙ୍କର ଅନୁକୂଳନ",
-      en: `Adaptation is a special feature or behaviour that helps an organism survive in its habitat.
+ବାସସ୍ଥାନ ଜୀବମାନଙ୍କୁ ଖାଦ୍ୟ, ପାଣି, ଆଶ୍ରୟ ଓ ଉପଯୁକ୍ତ ପରିବେଶ ଯୋଗାଇଥାଏ।
 
-Examples:
+ବିଭିନ୍ନ ଜୀବଙ୍କୁ ଭିନ୍ନ ବାସସ୍ଥାନ ଆବଶ୍ୟକ। ମାଛ ସାଧାରଣତଃ ଜଳ ବାହାରେ ଦୀର୍ଘ ସମୟ ବଞ୍ଚିପାରେ ନାହିଁ, ଯେତେବେଳେ ଅନେକ ସ୍ଥଳଜ ପ୍ରାଣୀ ସବୁବେଳେ ଜଳ ଭିତରେ ବଞ୍ଚିପାରନ୍ତି ନାହିଁ।`
+      },
+      {
+        heading: "3. Adaptations in Living Organisms",
+        headingOr: "୩. ଜୀବମାନଙ୍କର ଅନୁକୂଳନ",
+        en: `An adaptation is a feature or characteristic that helps an organism survive in its habitat.
 
-1. Camel:
-- Has broad, padded feet that help it walk on sand.
-- Long eyelashes help protect its eyes from blowing sand.
-- Can survive with limited water for a considerable period.
+Let us understand this with examples.
 
-2. Fish:
-- Has a streamlined body that helps it move through water.
-- Uses gills to obtain dissolved oxygen from water.
-- Fins help in swimming and changing direction.
+Camel:
+- A camel has broad feet that help it walk on loose sand.
+- Its long legs keep its body away from the hot ground.
+- Its hump stores fat, which can be used as an energy reserve.
+- It can tolerate conditions with limited water better than many animals.
 
-3. Cactus:
-- Leaves are reduced to spines in many cactus plants.
-- A thick green stem stores water and carries out photosynthesis.
-- Spines help reduce water loss and protect the plant.
+Fish:
+- A fish has a streamlined body that helps it move through water.
+- Fins help it swim and maintain balance.
+- Gills help it obtain oxygen dissolved in water.
 
-4. Polar bear:
-- Thick fur and a layer of fat help keep its body warm.
-- White fur helps it blend with snowy surroundings.
+Cactus:
+- A cactus has leaves modified into spines, which help reduce water loss.
+- Its thick green stem stores water and carries out photosynthesis.
+- Its roots can spread to collect available water.
 
-Adaptations help organisms live successfully in particular environments.`,
-      or: `ଅନୁକୂଳନ ହେଉଛି ଜୀବମାନଙ୍କର ଏପରି ବିଶେଷ ଗୁଣ ବା ଆଚରଣ, ଯାହା ସେମାନଙ୍କୁ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।
+Mangrove plants:
+- Many mangroves grow in muddy coastal areas.
+- Some have special roots that help them exchange gases in waterlogged soil.
+- Their roots help support them in soft mud.
 
-ଉଦାହରଣ:
+Adaptations are related to the conditions of the habitat. They help organisms survive, but they do not mean that an organism can live comfortably in every environment.`,
+        or: `ଅନୁକୂଳନ ହେଉଛି ଜୀବର ଏପରି ଏକ ବିଶେଷ ଲକ୍ଷଣ ଯାହା ତାକୁ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।
 
-୧. ଓଟ:
-- ଏହାର ଚଉଡ଼ା ଓ ନରମ ପାଦ ବାଲି ଉପରେ ଚାଲିବାରେ ସାହାଯ୍ୟ କରେ।
-- ଲମ୍ବା ଆଖିପତା ଉଡ଼ୁଥିବା ବାଲିରୁ ଆଖିକୁ ସୁରକ୍ଷା ଦିଏ।
-- ଏହା ଦୀର୍ଘ ସମୟ ପର୍ଯ୍ୟନ୍ତ କମ୍ ପାଣିରେ ବଞ୍ଚିପାରେ।
+ଉଦାହରଣ ମାଧ୍ୟମରେ ବୁଝିବା।
 
-୨. ମାଛ:
-- ଏହାର ସୁଡ଼ୌଳ ଶରୀର ପାଣିରେ ଗତି କରିବାରେ ସାହାଯ୍ୟ କରେ।
-- ଗାଲିସି ଦ୍ୱାରା ପାଣିରେ ଦ୍ରବୀଭୂତ ଅମ୍ଳଜାନ ଗ୍ରହଣ କରେ।
-- ପକ୍ଷ ସଦୃଶ ଫିନ୍‌ ପହଁରିବା ଓ ଦିଗ ବଦଳାଇବାରେ ସାହାଯ୍ୟ କରେ।
+ଓଟ:
+- ଓଟର ପାଦ ଚଉଡ଼ା ହୋଇଥିବାରୁ ତାହା ବାଲିରେ ଚାଲିବାରେ ସାହାଯ୍ୟ କରେ।
+- ଏହାର ଲମ୍ବା ଗୋଡ଼ ଶରୀରକୁ ଗରମ ଭୂମିଠାରୁ ଦୂରରେ ରଖେ।
+- ଏହାର କୁଜରେ ଚର୍ବି ସଞ୍ଚିତ ରହେ, ଯାହା ଶକ୍ତିର ଉତ୍ସ ଭାବେ କାମ କରେ।
+- ଅନେକ ପ୍ରାଣୀଙ୍କ ତୁଳନାରେ ଏହା କମ୍ ପାଣି ଥିବା ପରିସ୍ଥିତିକୁ ଭଲ ଭାବରେ ସହିପାରେ।
 
-୩. ନାଗଫେଣୀ:
-- ଅନେକ ନାଗଫେଣୀରେ ପତ୍ର କଣ୍ଟାରେ ପରିଣତ ହୋଇଥାଏ।
-- ମୋଟା ସବୁଜ କାଣ୍ଡ ପାଣି ସଞ୍ଚୟ କରେ ଓ ଆଲୋକ ସଂଶ୍ଳେଷଣ କରେ।
-- କଣ୍ଟା ପାଣିର କ୍ଷୟ କମାଇବା ଓ ଗଛକୁ ସୁରକ୍ଷା ଦେବାରେ ସାହାଯ୍ୟ କରେ।
+ମାଛ:
+- ମାଛର ଶରୀର ଧାରାରେଖୀୟ ହୋଇଥିବାରୁ ଜଳରେ ଗତି କରିବା ସହଜ ହୁଏ।
+- ପକ୍ଷ ବା ଫିନ୍ ପହଁରିବା ଓ ସନ୍ତୁଳନ ରଖିବାରେ ସାହାଯ୍ୟ କରେ।
+- ଗାଲି ଜଳରେ ଦ୍ରବୀଭୂତ ଅମ୍ଳଜାନ ଗ୍ରହଣ କରିବାରେ ସାହାଯ୍ୟ କରେ।
 
-୪. ମେରୁ ଭାଲୁ:
-- ମୋଟା ଲୋମ ଓ ଚର୍ବିର ସ୍ତର ଶରୀରକୁ ଗରମ ରଖେ।
-- ଧଳା ଲୋମ ବରଫାଚ୍ଛାଦିତ ପରିବେଶ ସହିତ ମିଶିଯିବାରେ ସାହାଯ୍ୟ କରେ।
+କାକ୍ଟସ୍:
+- କାକ୍ଟସ୍‌ର ପତ୍ର କଣ୍ଟାରେ ପରିଣତ ହୋଇଥାଏ, ଯାହା ଜଳ ହ୍ରାସ କମାଏ।
+- ଏହାର ମୋଟା ସବୁଜ କାଣ୍ଡ ଜଳ ସଞ୍ଚୟ କରେ ଓ ଖାଦ୍ୟ ପ୍ରସ୍ତୁତ କରେ।
+- ଏହାର ମୂଳ ଉପଲବ୍ଧ ଜଳ ସଂଗ୍ରହ କରିବା ପାଇଁ ବିସ୍ତାରିତ ହୋଇପାରେ।
 
-ଅନୁକୂଳନ ଜୀବମାନଙ୍କୁ ନିର୍ଦ୍ଦିଷ୍ଟ ପରିବେଶରେ ସଫଳତାର ସହିତ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।`
-    },
+ହେନ୍ତାଳ ଓ ଅନ୍ୟ ମ୍ୟାଙ୍ଗ୍ରୋଭ୍ ଉଦ୍ଭିଦ:
+- ଅନେକ ମ୍ୟାଙ୍ଗ୍ରୋଭ୍ କାଦୁଆ ଉପକୂଳ ଅଞ୍ଚଳରେ ବଢ଼ନ୍ତି।
+- କେତେକ ଗଛର ବିଶେଷ ମୂଳ ଜଳଭରା ମାଟିରେ ଗ୍ୟାସ ବିନିମୟରେ ସାହାଯ୍ୟ କରେ।
+- ସେମାନଙ୍କ ମୂଳ ନରମ କାଦୁଆ ମାଟିରେ ଗଛକୁ ଧରି ରଖେ।
 
-    {
-      heading: "6. Grouping Living Organisms",
-      headingOr: "୬. ଜୀବମାନଙ୍କର ଶ୍ରେଣୀବିଭାଗ",
-      en: `There are many kinds of living organisms. Scientists group organisms based on their similarities and differences. This makes the study of living things easier.
+ଅନୁକୂଳନ ବାସସ୍ଥାନର ପରିସ୍ଥିତି ସହିତ ସମ୍ପର୍କିତ। ଏହା ଜୀବମାନଙ୍କୁ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ, କିନ୍ତୁ ଏହାର ଅର୍ଥ ନୁହେଁ ଯେ ଜୀବଟି ସବୁ ପରିବେଶରେ ସହଜରେ ବଞ୍ଚିପାରିବ।`
+      },
+      {
+        heading: "4. Different Types of Plants",
+        headingOr: "୪. ବିଭିନ୍ନ ପ୍ରକାରର ଉଦ୍ଭିଦ",
+        en: `Plants differ in their size, stem, branches and growth habits.
 
-For example, animals can be grouped according to the presence or absence of a backbone.
+They can be grouped into the following common types.
+
+1. Herbs:
+- Small plants with soft, green stems.
+- Usually have a short life span.
+- Examples: Mint, coriander and spinach.
+
+2. Shrubs:
+- Medium-sized bushy plants.
+- Usually have several woody stems arising near the base.
+- Examples: Rose, hibiscus and cotton.
+
+3. Trees:
+- Tall and large plants.
+- Usually have a thick, hard, woody trunk.
+- Examples: Mango, neem and banyan.
+
+4. Climbers:
+- Plants with weak stems that need support to grow upwards.
+- Examples: Money plant, grapevine and pea plant.
+
+5. Creepers:
+- Plants with weak stems that spread along the ground.
+- Examples: Pumpkin, watermelon and some types of gourds.
+
+Plants may also be grouped according to other features, such as the presence of flowers, seeds and the structure of their leaves.
+
+Remember: A plant's size alone is not always enough to classify it. We should observe its stem and growth pattern too.`,
+        or: `ଉଦ୍ଭିଦମାନଙ୍କର ଆକାର, କାଣ୍ଡ, ଶାଖା ଓ ବୃଦ୍ଧିର ପ୍ରକାର ଭିନ୍ନ ଭିନ୍ନ ହୋଇଥାଏ।
+
+ସାଧାରଣତଃ ଉଦ୍ଭିଦଗୁଡ଼ିକୁ ନିମ୍ନଲିଖିତ ଦଳରେ ବିଭକ୍ତ କରାଯାଏ।
+
+୧. ଶାକୀୟ ଉଦ୍ଭିଦ:
+- ଛୋଟ ଉଦ୍ଭିଦ ଯାହାର କାଣ୍ଡ କୋମଳ ଓ ସବୁଜ।
+- ସାଧାରଣତଃ ଏମାନଙ୍କର ଜୀବନକାଳ କମ୍।
+- ଉଦାହରଣ: ପୋଦିନା, ଧନିଆ ଓ ପାଳଙ୍ଗ।
+
+୨. ଗୁଳ୍ମ:
+- ମଧ୍ୟମ ଆକାରର ବୁଦାଳିଆ ଉଦ୍ଭିଦ।
+- ସାଧାରଣତଃ ଏମାନଙ୍କର ମୂଳ ପାଖରୁ ଅନେକ କାଠିଆ କାଣ୍ଡ ବାହାରେ।
+- ଉଦାହରଣ: ଗୋଲାପ, ମନ୍ଦାର ଓ କପା।
+
+୩. ବୃକ୍ଷ:
+- ଉଚ୍ଚ ଓ ବଡ଼ ଉଦ୍ଭିଦ।
+- ସାଧାରଣତଃ ଏମାନଙ୍କର ମୋଟା, ଶକ୍ତ ଓ କାଠିଆ କାଣ୍ଡ ଥାଏ।
+- ଉଦାହରଣ: ଆମ୍ବ, ନିମ୍ବ ଓ ବରଗଛ।
+
+୪. ଆରୋହୀ ଉଦ୍ଭିଦ:
+- ଏମାନଙ୍କର କାଣ୍ଡ ଦୁର୍ବଳ ହୋଇଥାଏ ଏବଂ ଉପରକୁ ବଢ଼ିବା ପାଇଁ ଆଶ୍ରୟ ଦରକାର।
+- ଉଦାହରଣ: ମନିପ୍ଲାଣ୍ଟ, ଅଙ୍ଗୁର ଲତା ଓ ମଟର ଗଛ।
+
+୫. ଲତା ବା ଭୂମିରେ ବିସ୍ତାରିତ ଉଦ୍ଭିଦ:
+- ଏମାନଙ୍କର କାଣ୍ଡ ଦୁର୍ବଳ ହୋଇଥାଏ ଓ ଭୂମି ଉପରେ ବିସ୍ତାରିତ ହୁଏ।
+- ଉଦାହରଣ: କଖାରୁ, ତରଭୁଜ ଓ କେତେକ ପ୍ରକାରର କଖାରୁଜାତୀୟ ଗଛ।
+
+ଫୁଲ, ମଞ୍ଜି ଓ ପତ୍ରର ଗଠନ ଭଳି ଅନ୍ୟାନ୍ୟ ଲକ୍ଷଣ ଆଧାରରେ ମଧ୍ୟ ଉଦ୍ଭିଦଗୁଡ଼ିକୁ ବିଭକ୍ତ କରାଯାଇପାରେ।
+
+ମନେରଖ: କେବଳ ଗଛର ଆକାର ଦେଖି ଶ୍ରେଣୀବିଭାଗ କରିବା ସବୁବେଳେ ଠିକ୍ ନୁହେଁ। ଏହାର କାଣ୍ଡ ଓ ବୃଦ୍ଧିର ପ୍ରକାର ମଧ୍ୟ ଦେଖିବା ଉଚିତ।`
+      },
+      {
+        heading: "5. Different Types of Animals",
+        headingOr: "୫. ବିଭିନ୍ନ ପ୍ରକାରର ପ୍ରାଣୀ",
+        en: `Animals show great variety in their body structure, movement, food habits and habitats.
+
+Based on movement:
+- Walkers: Humans, dogs and elephants.
+- Flyers: Birds and many insects.
+- Swimmers: Fish and dolphins.
+- Crawlers: Snakes and earthworms.
+
+Based on food habits:
+1. Herbivores: Animals that mainly eat plants. Examples: Cow, deer and goat.
+2. Carnivores: Animals that mainly eat other animals. Examples: Tiger, lion and eagle.
+3. Omnivores: Animals that eat both plants and animals. Examples: Humans, bears and crows.
+
+Animals can also be grouped by the presence or absence of a backbone.
 
 Vertebrates:
 Animals that have a backbone.
-Examples: Fish, frog, snake, bird, cow and human beings.
+Examples: Fish, frogs, birds, reptiles and mammals.
 
 Invertebrates:
 Animals that do not have a backbone.
-Examples: Earthworm, butterfly, snail, spider and octopus.
+Examples: Earthworms, butterflies, snails and spiders.
 
-Plants can also be grouped by their characteristics, such as their size, stem structure and whether they produce flowers.
+These groups help us understand the similarities and differences among animals.`,
+        or: `ପ୍ରାଣୀମାନଙ୍କର ଶରୀର ଗଠନ, ଗତି, ଖାଦ୍ୟ ଅଭ୍ୟାସ ଓ ବାସସ୍ଥାନରେ ବହୁତ ବିବିଧତା ଦେଖାଯାଏ।
 
-Classification helps us study the enormous variety of living organisms in an organised way.`,
-      or: `ପୃଥିବୀରେ ଅନେକ ପ୍ରକାରର ଜୀବ ଅଛନ୍ତି। ବୈଜ୍ଞାନିକମାନେ ଜୀବମାନଙ୍କର ସମାନତା ଓ ଭିନ୍ନତା ଆଧାରରେ ସେମାନଙ୍କୁ ବିଭିନ୍ନ ଦଳରେ ରଖନ୍ତି। ଏହାଦ୍ୱାରା ଜୀବଜଗତର ଅଧ୍ୟୟନ ସହଜ ହୁଏ।
+ଗତି ଅନୁସାରେ:
+- ଚାଲୁଥିବା ପ୍ରାଣୀ: ମଣିଷ, କୁକୁର ଓ ହାତୀ।
+- ଉଡ଼ୁଥିବା ପ୍ରାଣୀ: ପକ୍ଷୀ ଓ ଅନେକ କୀଟପତଙ୍ଗ।
+- ପହଁରୁଥିବା ପ୍ରାଣୀ: ମାଛ ଓ ଡଲଫିନ୍।
+- ଗୁରୁଣ୍ଡୁଥିବା ପ୍ରାଣୀ: ସାପ ଓ ଜିଆ।
 
-ଉଦାହରଣ ସ୍ୱରୂପ, ମେରୁଦଣ୍ଡ ଥିବା ବା ନଥିବା ଆଧାରରେ ପ୍ରାଣୀମାନଙ୍କୁ ଭାଗ କରାଯାଏ।
+ଖାଦ୍ୟ ଅଭ୍ୟାସ ଅନୁସାରେ:
+୧. ତୃଣଭୋଜୀ: ମୁଖ୍ୟତଃ ଉଦ୍ଭିଦ ଖାଉଥିବା ପ୍ରାଣୀ। ଉଦାହରଣ: ଗାଈ, ହରିଣ ଓ ଛେଳି।
+୨. ମାଂସାହାରୀ: ମୁଖ୍ୟତଃ ଅନ୍ୟ ପ୍ରାଣୀଙ୍କୁ ଖାଉଥିବା ପ୍ରାଣୀ। ଉଦାହରଣ: ବାଘ, ସିଂହ ଓ ଉତ୍କ୍ରୋଶ।
+୩. ସର୍ବଭୋଜୀ: ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀ ଉଭୟକୁ ଖାଉଥିବା ପ୍ରାଣୀ। ଉଦାହରଣ: ମଣିଷ, ଭାଲୁ ଓ କାଉ।
 
-ମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀ:
-ଯେଉଁ ପ୍ରାଣୀମାନଙ୍କର ମେରୁଦଣ୍ଡ ଅଛି।
-ଉଦାହରଣ: ମାଛ, ବେଙ୍ଗ, ସାପ, ପକ୍ଷୀ, ଗାଈ ଓ ମଣିଷ।
+ମେରୁଦଣ୍ଡ ଥିବା ବା ନଥିବା ଆଧାରରେ ମଧ୍ୟ ପ୍ରାଣୀମାନଙ୍କୁ ବିଭକ୍ତ କରାଯାଇପାରେ।
 
-ଅମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀ:
-ଯେଉଁ ପ୍ରାଣୀମାନଙ୍କର ମେରୁଦଣ୍ଡ ନାହିଁ।
-ଉଦାହରଣ: ଜିଆ, ପ୍ରଜାପତି, ଶାମୁକା, ବୁଢ଼ିଆଣୀ ଓ ଅକ୍ଟୋପସ୍।
+ମେରୁଦଣ୍ଡୀ:
+ଯେଉଁ ପ୍ରାଣୀମାନଙ୍କର ମେରୁଦଣ୍ଡ ଥାଏ।
+ଉଦାହରଣ: ମାଛ, ବେଙ୍ଗ, ପକ୍ଷୀ, ସରୀସୃପ ଓ ସ୍ତନ୍ୟପାୟୀ ପ୍ରାଣୀ।
 
-ଉଦ୍ଭିଦମାନଙ୍କୁ ମଧ୍ୟ ଆକାର, କାଣ୍ଡର ଗଠନ ଓ ଫୁଲ ହେବା ଆଧାରରେ ଶ୍ରେଣୀବିଭାଗ କରାଯାଇପାରେ।
+ଅମେରୁଦଣ୍ଡୀ:
+ଯେଉଁ ପ୍ରାଣୀମାନଙ୍କର ମେରୁଦଣ୍ଡ ନଥାଏ।
+ଉଦାହରଣ: ଜିଆ, ପ୍ରଜାପତି, ଶାମୁକା ଓ ବୁଢ଼ିଆଣୀ।
 
-ଶ୍ରେଣୀବିଭାଗ ଦ୍ୱାରା ଜୀବମାନଙ୍କର ବିଶାଳ ବିବିଧତାକୁ ବ୍ୟବସ୍ଥିତ ଭାବରେ ଅଧ୍ୟୟନ କରିହୁଏ।`
-    },
+ଏହି ଦଳଗୁଡ଼ିକ ପ୍ରାଣୀମାନଙ୍କର ସମାନତା ଓ ପାର୍ଥକ୍ୟ ବୁଝିବାରେ ସାହାଯ୍ୟ କରେ।`
+      },
+      {
+        heading: "6. Biodiversity and Its Conservation",
+        headingOr: "୬. ଜୈବ ବିବିଧତା ଓ ଏହାର ସଂରକ୍ଷଣ",
+        en: `Biodiversity means the variety of living organisms found in a region or on Earth.
 
-    {
-      heading: "7. Importance of Biodiversity",
-      headingOr: "୭. ଜୈବ ବିବିଧତାର ଗୁରୁତ୍ୱ",
-      en: `Biodiversity is essential for maintaining healthy ecosystems.
+Why is biodiversity important?
 
-Its importance includes:
+1. Food: Plants, animals and other organisms provide food.
+2. Oxygen: Green plants release oxygen during photosynthesis.
+3. Balance in nature: Different organisms are connected through food chains and other relationships.
+4. Soil health: Earthworms and microorganisms help maintain healthy soil.
+5. Medicines: Many medicines are obtained from plants and other natural sources.
+6. Clean environment: Organisms contribute to the functioning of ecosystems.
 
-1. Food:
-Plants and animals provide food for humans and other organisms.
+What threatens biodiversity?
+- Cutting down forests.
+- Pollution of air, water and soil.
+- Destruction of natural habitats.
+- Excessive hunting and exploitation.
+- Climate change.
 
-2. Oxygen:
-Green plants release oxygen during photosynthesis.
+How can we protect biodiversity?
+- Plant and protect trees.
+- Avoid wasting water.
+- Reduce plastic waste.
+- Keep rivers, ponds and surroundings clean.
+- Protect wildlife and their habitats.
+- Use natural resources responsibly.
 
-3. Soil fertility:
-Earthworms and microorganisms help maintain healthy soil.
+Every small action matters. Protecting plants and animals helps maintain the balance of nature.`,
+        or: `ଜୈବ ବିବିଧତାର ଅର୍ଥ ହେଉଛି କୌଣସି ଅଞ୍ଚଳ ବା ପୃଥିବୀରେ ମିଳୁଥିବା ବିଭିନ୍ନ ପ୍ରକାରର ଜୀବମାନଙ୍କର ବିବିଧତା।
 
-4. Pollination:
-Bees, butterflies and other organisms help many plants produce fruits and seeds.
+ଜୈବ ବିବିଧତା କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?
 
-5. Ecological balance:
-Different organisms are connected through food chains and other relationships.
+୧. ଖାଦ୍ୟ: ଉଦ୍ଭିଦ, ପ୍ରାଣୀ ଓ ଅନ୍ୟ ଜୀବ ଆମକୁ ଖାଦ୍ୟ ଯୋଗାନ୍ତି।
+୨. ଅମ୍ଳଜାନ: ସବୁଜ ଉଦ୍ଭିଦ ଆଲୋକ ସଂଶ୍ଳେଷଣ ସମୟରେ ଅମ୍ଳଜାନ ମୁକ୍ତ କରନ୍ତି।
+୩. ପ୍ରକୃତିର ସନ୍ତୁଳନ: ବିଭିନ୍ନ ଜୀବ ଖାଦ୍ୟ ଶୃଙ୍ଖଳ ଓ ଅନ୍ୟ ସମ୍ପର୍କ ମାଧ୍ୟମରେ ପରସ୍ପର ସହିତ ଜଡ଼ିତ।
+୪. ମାଟିର ସ୍ୱାସ୍ଥ୍ୟ: ଜିଆ ଓ ଅଣୁଜୀବ ମାଟିକୁ ସୁସ୍ଥ ରଖିବାରେ ସାହାଯ୍ୟ କରନ୍ତି।
+୫. ଔଷଧ: ଅନେକ ଔଷଧ ଉଦ୍ଭିଦ ଓ ଅନ୍ୟ ପ୍ରାକୃତିକ ଉତ୍ସରୁ ମିଳେ।
+୬. ସ୍ୱଚ୍ଛ ପରିବେଶ: ଜୀବମାନେ ପରିସଂସ୍ଥାର କାର୍ଯ୍ୟକୁ ସଠିକ୍ ଭାବରେ ଚାଲୁ ରଖିବାରେ ସାହାଯ୍ୟ କରନ୍ତି।
 
-We should protect biodiversity by planting trees, conserving forests, avoiding pollution and protecting wildlife.`,
-      or: `ସୁସ୍ଥ ପରିସ୍ଥିତିତନ୍ତ୍ର ରକ୍ଷା ପାଇଁ ଜୈବ ବିବିଧତା ଅତ୍ୟନ୍ତ ଆବଶ୍ୟକ।
+ଜୈବ ବିବିଧତା ପ୍ରତି କେଉଁ ବିପଦ ରହିଛି?
+- ଜଙ୍ଗଲ କାଟିବା।
+- ବାୟୁ, ଜଳ ଓ ମାଟି ପ୍ରଦୂଷଣ।
+- ପ୍ରାକୃତିକ ବାସସ୍ଥାନ ନଷ୍ଟ କରିବା।
+- ଅତ୍ୟଧିକ ଶିକାର ଓ ଶୋଷଣ।
+- ଜଳବାୟୁ ପରିବର୍ତ୍ତନ।
 
-ଏହାର ଗୁରୁତ୍ୱ:
+ଆମେ କିପରି ଜୈବ ବିବିଧତାକୁ ସୁରକ୍ଷା କରିପାରିବା?
+- ଗଛ ଲଗାଇବା ଓ ସେଗୁଡ଼ିକର ସୁରକ୍ଷା କରିବା।
+- ପାଣି ଅପଚୟ ନକରିବା।
+- ପ୍ଲାଷ୍ଟିକ୍ ବର୍ଜ୍ୟ କମାଇବା।
+- ନଦୀ, ପୋଖରୀ ଓ ଚାରିପାଖକୁ ସଫା ରଖିବା।
+- ବନ୍ୟପ୍ରାଣୀ ଓ ସେମାନଙ୍କ ବାସସ୍ଥାନକୁ ସୁରକ୍ଷା କରିବା।
+- ପ୍ରାକୃତିକ ସମ୍ପଦକୁ ଦାୟିତ୍ୱର ସହିତ ବ୍ୟବହାର କରିବା।
 
-୧. ଖାଦ୍ୟ:
-ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀ ମଣିଷ ଓ ଅନ୍ୟ ଜୀବମାନଙ୍କୁ ଖାଦ୍ୟ ଯୋଗାନ୍ତି।
+ପ୍ରତ୍ୟେକ ଛୋଟ ପଦକ୍ଷେପ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ। ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀମାନଙ୍କୁ ସୁରକ୍ଷା କଲେ ପ୍ରକୃତିର ସନ୍ତୁଳନ ରହିଥାଏ।`
+      }
+    ],
 
-୨. ଅମ୍ଳଜାନ:
-ସବୁଜ ଉଦ୍ଭିଦ ଆଲୋକ ସଂଶ୍ଳେଷଣ ସମୟରେ ଅମ୍ଳଜାନ ମୁକ୍ତ କରନ୍ତି।
+    scientificMethod: [
+      {
+        step: "Observe",
+        odia: "ପର୍ଯ୍ୟବେକ୍ଷଣ",
+        meaning: "Look carefully at different plants and animals.",
+        meaningOr: "ବିଭିନ୍ନ ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀଙ୍କୁ ଧ୍ୟାନର ସହିତ ଦେଖିବା।"
+      },
+      {
+        step: "Compare",
+        odia: "ତୁଳନା",
+        meaning: "Find similarities and differences between organisms.",
+        meaningOr: "ଜୀବମାନଙ୍କ ମଧ୍ୟରେ ସମାନତା ଓ ପାର୍ଥକ୍ୟ ଖୋଜିବା।"
+      },
+      {
+        step: "Classify",
+        odia: "ଶ୍ରେଣୀବିଭାଗ",
+        meaning: "Group organisms according to shared features.",
+        meaningOr: "ସମାନ ଲକ୍ଷଣ ଆଧାରରେ ଜୀବମାନଙ୍କୁ ଦଳରେ ରଖିବା।"
+      },
+      {
+        step: "Record",
+        odia: "ଲିପିବଦ୍ଧ କରିବା",
+        meaning: "Write down the observations and comparisons.",
+        meaningOr: "ପର୍ଯ୍ୟବେକ୍ଷଣ ଓ ତୁଳନାଗୁଡ଼ିକୁ ଲେଖି ରଖିବା।"
+      }
+    ],
 
-୩. ମାଟିର ଉର୍ବରତା:
-ଜିଆ ଓ ଅଣୁଜୀବମାନେ ମାଟିକୁ ସୁସ୍ଥ ରଖିବାରେ ସାହାଯ୍ୟ କରନ୍ତି।
+    workedExamples: [
+      {
+        question: "A plant has a soft green stem and is small in size. Which common plant group does it belong to?",
+        questionOr: "ଏକ ଗଛର କାଣ୍ଡ କୋମଳ ଓ ସବୁଜ ଏବଂ ଏହା ଆକାରରେ ଛୋଟ। ଏହା କେଉଁ ପ୍ରକାରର ଉଦ୍ଭିଦ?",
+        solution: "It is likely to be a herb. Herbs are generally small plants with soft, green stems. Examples include mint and coriander.",
+        solutionOr: "ଏହା ସମ୍ଭବତଃ ଏକ ଶାକୀୟ ଉଦ୍ଭିଦ। ଶାକୀୟ ଉଦ୍ଭିଦ ସାଧାରଣତଃ ଛୋଟ ଓ କୋମଳ ସବୁଜ କାଣ୍ଡଯୁକ୍ତ ହୋଇଥାଏ। ପୋଦିନା ଓ ଧନିଆ ଏହାର ଉଦାହରଣ।"
+      },
+      {
+        question: "A fish has fins, gills and a streamlined body. Explain how these features help it live in water.",
+        questionOr: "ଏକ ମାଛର ପକ୍ଷ, ଗାଲି ଓ ଧାରାରେଖୀୟ ଶରୀର ରହିଛି। ଏହି ଲକ୍ଷଣଗୁଡ଼ିକ ଜଳରେ ବଞ୍ଚିବାରେ କିପରି ସାହାଯ୍ୟ କରେ?",
+        solution: "Fins help the fish swim and balance. Gills help it obtain oxygen dissolved in water. Its streamlined body reduces resistance while moving through water.",
+        solutionOr: "ପକ୍ଷ ମାଛକୁ ପହଁରିବା ଓ ସନ୍ତୁଳନ ରଖିବାରେ ସାହାଯ୍ୟ କରେ। ଗାଲି ଜଳରେ ଦ୍ରବୀଭୂତ ଅମ୍ଳଜାନ ଗ୍ରହଣ କରେ। ଧାରାରେଖୀୟ ଶରୀର ଜଳ ମଧ୍ୟରେ ଗତି କରିବା ସମୟରେ ବାଧା କମାଏ।"
+      }
+    ],
 
-୪. ପରାଗଣ:
-ମହୁମାଛି, ପ୍ରଜାପତି ଓ ଅନ୍ୟ ଜୀବ ଅନେକ ଉଦ୍ଭିଦରେ ଫଳ ଓ ମଞ୍ଜି ଉତ୍ପାଦନରେ ସାହାଯ୍ୟ କରନ୍ତି।
+    activities: [
+      {
+        title: "Activity 1: Observe and Classify Plants",
+        titleOr: "କାର୍ଯ୍ୟ ୧: ଉଦ୍ଭିଦକୁ ଦେଖ ଓ ଶ୍ରେଣୀବିଭାଗ କର",
+        materials: "Notebook, pencil and safe observations of plants around your home or school.",
+        materialsOr: "ଖାତା, ପେନସିଲ୍ ଓ ଘର ବା ବିଦ୍ୟାଳୟ ଚାରିପାଖରେ ଥିବା ଉଦ୍ଭିଦମାନଙ୍କର ସୁରକ୍ଷିତ ପର୍ଯ୍ୟବେକ୍ଷଣ।",
+        procedure: [
+          "Observe five different plants without damaging them.",
+          "Look at their size, stem and growth pattern.",
+          "Identify whether each is a herb, shrub, tree, climber or creeper.",
+          "Write the plant name and your reason for classifying it."
+        ],
+        procedureOr: [
+          "କୌଣସି କ୍ଷତି ନକରି ପାଞ୍ଚଟି ଭିନ୍ନ ଉଦ୍ଭିଦକୁ ଦେଖ।",
+          "ସେମାନଙ୍କର ଆକାର, କାଣ୍ଡ ଓ ବୃଦ୍ଧିର ପ୍ରକାର ଦେଖ।",
+          "ପ୍ରତ୍ୟେକଟି ଶାକୀୟ ଉଦ୍ଭିଦ, ଗୁଳ୍ମ, ବୃକ୍ଷ, ଆରୋହୀ ବା ଭୂମିରେ ବିସ୍ତାରିତ ଉଦ୍ଭିଦ କି ନାହିଁ ଚିହ୍ନଟ କର।",
+          "ଉଦ୍ଭିଦର ନାମ ଓ ଶ୍ରେଣୀବିଭାଗର କାରଣ ଲେଖ।"
+        ],
+        conclusion: "Plants can be grouped by observing their stem, size and growth habit.",
+        conclusionOr: "ଉଦ୍ଭିଦର କାଣ୍ଡ, ଆକାର ଓ ବୃଦ୍ଧିର ପ୍ରକାର ଦେଖି ସେମାନଙ୍କୁ ବିଭିନ୍ନ ଦଳରେ ରଖିହେବ।"
+      },
+      {
+        title: "Activity 2: Match Animals with Their Habitats",
+        titleOr: "କାର୍ଯ୍ୟ ୨: ପ୍ରାଣୀମାନଙ୍କୁ ସେମାନଙ୍କ ବାସସ୍ଥାନ ସହିତ ମିଳାଅ",
+        materials: "Notebook and pencil.",
+        materialsOr: "ଖାତା ଓ ପେନସିଲ୍।",
+        procedure: [
+          "Write the names of ten animals.",
+          "Write the habitat of each animal.",
+          "Note one body feature that helps each animal live there.",
+          "Compare the animals and discuss their adaptations."
+        ],
+        procedureOr: [
+          "ଦଶଟି ପ୍ରାଣୀଙ୍କ ନାମ ଲେଖ।",
+          "ପ୍ରତ୍ୟେକ ପ୍ରାଣୀର ବାସସ୍ଥାନ ଲେଖ।",
+          "ପ୍ରତ୍ୟେକ ପ୍ରାଣୀକୁ ସେଠାରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରୁଥିବା ଗୋଟିଏ ଶାରୀରିକ ଲକ୍ଷଣ ଲେଖ।",
+          "ପ୍ରାଣୀମାନଙ୍କୁ ତୁଳନା କର ଓ ସେମାନଙ୍କ ଅନୁକୂଳନ ବିଷୟରେ ଆଲୋଚନା କର।"
+        ],
+        conclusion: "Different animals have different features that help them survive in their habitats.",
+        conclusionOr: "ବିଭିନ୍ନ ପ୍ରାଣୀଙ୍କର ଭିନ୍ନ ଭିନ୍ନ ଲକ୍ଷଣ ରହିଛି, ଯାହା ସେମାନଙ୍କୁ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।"
+      }
+    ],
 
-୫. ପରିବେଶର ସନ୍ତୁଳନ:
-ବିଭିନ୍ନ ଜୀବ ଖାଦ୍ୟଶୃଙ୍ଖଳ ଓ ଅନ୍ୟାନ୍ୟ ସମ୍ପର୍କ ଦ୍ୱାରା ପରସ୍ପର ସହିତ ଜଡ଼ିତ।
+    shortQuestions: [
+      {
+        q: "What is biodiversity?",
+        qOr: "ଜୈବ ବିବିଧତା କ'ଣ?",
+        a: "Biodiversity is the variety of living organisms found in a region or on Earth.",
+        aOr: "କୌଣସି ଅଞ୍ଚଳ ବା ପୃଥିବୀରେ ମିଳୁଥିବା ବିଭିନ୍ନ ପ୍ରକାରର ଜୀବମାନଙ୍କର ବିବିଧତାକୁ ଜୈବ ବିବିଧତା କୁହାଯାଏ।"
+      },
+      {
+        q: "What is a habitat?",
+        qOr: "ବାସସ୍ଥାନ କ'ଣ?",
+        a: "A habitat is the natural place where an organism lives and obtains the conditions it needs to survive.",
+        aOr: "ଯେଉଁ ପ୍ରାକୃତିକ ସ୍ଥାନରେ ଏକ ଜୀବ ବାସ କରେ ଓ ବଞ୍ଚିବା ପାଇଁ ଆବଶ୍ୟକ ପରିବେଶ ପାଏ, ତାହାକୁ ବାସସ୍ଥାନ କୁହାଯାଏ।"
+      },
+      {
+        q: "What is an adaptation?",
+        qOr: "ଅନୁକୂଳନ କ'ଣ?",
+        a: "An adaptation is a feature that helps an organism survive in its habitat.",
+        aOr: "ଜୀବର ଏପରି ଏକ ବିଶେଷ ଲକ୍ଷଣ ଯାହା ତାକୁ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ, ତାହାକୁ ଅନୁକୂଳନ କୁହାଯାଏ।"
+      },
+      {
+        q: "Give two examples of herbs.",
+        qOr: "ଶାକୀୟ ଉଦ୍ଭିଦର ଦୁଇଟି ଉଦାହରଣ ଦିଅ।",
+        a: "Mint and coriander are examples of herbs.",
+        aOr: "ପୋଦିନା ଓ ଧନିଆ ଶାକୀୟ ଉଦ୍ଭିଦର ଉଦାହରଣ।"
+      },
+      {
+        q: "What is the difference between vertebrates and invertebrates?",
+        qOr: "ମେରୁଦଣ୍ଡୀ ଓ ଅମେରୁଦଣ୍ଡୀ ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ କ'ଣ?",
+        a: "Vertebrates have a backbone, whereas invertebrates do not have a backbone.",
+        aOr: "ମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀମାନଙ୍କର ମେରୁଦଣ୍ଡ ଥାଏ, କିନ୍ତୁ ଅମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀମାନଙ୍କର ମେରୁଦଣ୍ଡ ନଥାଏ।"
+      }
+    ],
 
-ଗଛ ଲଗାଇବା, ଜଙ୍ଗଲ ସୁରକ୍ଷା କରିବା, ପ୍ରଦୂଷଣ କମାଇବା ଓ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ଦେବା ଦ୍ୱାରା ଆମେ ଜୈବ ବିବିଧତାକୁ ରକ୍ଷା କରିପାରିବା।`
-    }
-  ],
+    longQuestions: [
+      {
+        q: "Explain the different types of plants with examples.",
+        qOr: "ବିଭିନ୍ନ ପ୍ରକାରର ଉଦ୍ଭିଦକୁ ଉଦାହରଣ ସହିତ ବୁଝାଅ।",
+        a: "Plants can be grouped into herbs, shrubs, trees, climbers and creepers. Herbs are small plants with soft stems, such as mint. Shrubs are bushy plants such as rose. Trees are large plants with hard trunks, such as mango. Climbers have weak stems and need support, such as grapevine. Creepers spread along the ground, such as pumpkin.",
+        aOr: "ଉଦ୍ଭିଦଗୁଡ଼ିକୁ ଶାକୀୟ ଉଦ୍ଭିଦ, ଗୁଳ୍ମ, ବୃକ୍ଷ, ଆରୋହୀ ଓ ଭୂମିରେ ବିସ୍ତାରିତ ଉଦ୍ଭିଦରେ ବିଭକ୍ତ କରାଯାଏ। ଶାକୀୟ ଉଦ୍ଭିଦ ଛୋଟ ଓ କୋମଳ କାଣ୍ଡଯୁକ୍ତ, ଯେପରିକି ପୋଦିନା। ଗୁଳ୍ମ ବୁଦାଳିଆ, ଯେପରିକି ଗୋଲାପ। ବୃକ୍ଷ ବଡ଼ ଓ ଶକ୍ତ କାଣ୍ଡଯୁକ୍ତ, ଯେପରିକି ଆମ୍ବ। ଆରୋହୀ ଉଦ୍ଭିଦର କାଣ୍ଡ ଦୁର୍ବଳ ଥିବାରୁ ଆଶ୍ରୟ ଦରକାର, ଯେପରିକି ଅଙ୍ଗୁର ଲତା। ଭୂମିରେ ବିସ୍ତାରିତ ଉଦ୍ଭିଦ ଭୂମି ଉପରେ ବଢ଼େ, ଯେପରିକି କଖାରୁ।"
+      },
+      {
+        q: "Explain how adaptations help a camel and a fish survive in their habitats.",
+        qOr: "ଓଟ ଓ ମାଛ କିପରି ନିଜ ବାସସ୍ଥାନରେ ଅନୁକୂଳନ ଦ୍ୱାରା ବଞ୍ଚନ୍ତି ବୁଝାଅ।",
+        a: "A camel has broad feet that help it walk on sand, long legs that keep its body away from the hot ground and a hump that stores fat. A fish has a streamlined body for moving through water, fins for swimming and gills for obtaining oxygen dissolved in water. These features help each animal survive in its particular habitat.",
+        aOr: "ଓଟର ଚଉଡ଼ା ପାଦ ତାକୁ ବାଲିରେ ଚାଲିବାରେ ସାହାଯ୍ୟ କରେ। ଲମ୍ବା ଗୋଡ଼ ଶରୀରକୁ ଗରମ ଭୂମିଠାରୁ ଦୂରରେ ରଖେ ଏବଂ କୁଜରେ ଚର୍ବି ସଞ୍ଚିତ ରହେ। ମାଛର ଧାରାରେଖୀୟ ଶରୀର ଜଳରେ ଗତି କରିବାରେ, ପକ୍ଷ ପହଁରିବାରେ ଓ ଗାଲି ଜଳରେ ଦ୍ରବୀଭୂତ ଅମ୍ଳଜାନ ଗ୍ରହଣ କରିବାରେ ସାହାଯ୍ୟ କରେ। ଏହି ଲକ୍ଷଣଗୁଡ଼ିକ ପ୍ରତ୍ୟେକ ପ୍ରାଣୀକୁ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।"
+      }
+    ],
 
-  scientificMethod: [
-    {
-      step: "Observe",
-      odia: "ପର୍ଯ୍ୟବେକ୍ଷଣ",
-      meaning: "Observe different plants and animals around you.",
-      meaningOr: "ନିଜ ଚାରିପାଖରେ ଥିବା ବିଭିନ୍ନ ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀଙ୍କୁ ଦେଖ।"
-    },
-    {
-      step: "Compare",
-      odia: "ତୁଳନା",
-      meaning: "Compare their size, shape, food and habitats.",
-      meaningOr: "ସେମାନଙ୍କର ଆକାର, ଗଠନ, ଖାଦ୍ୟ ଓ ବାସସ୍ଥାନ ତୁଳନା କର।"
-    },
-    {
-      step: "Group",
-      odia: "ଶ୍ରେଣୀବିଭାଗ",
-      meaning: "Group organisms using common characteristics.",
-      meaningOr: "ସାଧାରଣ ଗୁଣ ଆଧାରରେ ଜୀବମାନଙ୍କୁ ଦଳରେ ବିଭକ୍ତ କର।"
-    },
-    {
-      step: "Record",
-      odia: "ତଥ୍ୟ ଲେଖିବା",
-      meaning: "Record the similarities and differences.",
-      meaningOr: "ସମାନତା ଓ ଭିନ୍ନତାଗୁଡ଼ିକୁ ଲେଖ।"
-    },
-    {
-      step: "Conclude",
-      odia: "ନିଷ୍କର୍ଷ",
-      meaning: "Explain what you learned from the comparison.",
-      meaningOr: "ତୁଳନାରୁ କ'ଣ ଶିଖିଲ ତାହା ବ୍ୟାଖ୍ୟା କର।"
-    }
-  ],
+    mcqs: [
+      {
+        question: "The variety of living organisms is called:",
+        options: ["Pollution", "Biodiversity", "Weather", "Movement"],
+        answer: 1,
+        explanation: "Biodiversity means the variety of living organisms."
+      },
+      {
+        question: "Which of these is an aquatic habitat?",
+        options: ["Desert", "Mountain", "Pond", "Grassland"],
+        answer: 2,
+        explanation: "A pond is a water-based habitat."
+      },
+      {
+        question: "Which animal is adapted to desert conditions?",
+        options: ["Camel", "Frog", "Dolphin", "Penguin"],
+        answer: 0,
+        explanation: "The camel has features that help it survive in desert conditions."
+      },
+      {
+        question: "Which part helps a fish obtain oxygen from water?",
+        options: ["Fins", "Gills", "Tail only", "Scales"],
+        answer: 1,
+        explanation: "Gills help fish obtain oxygen dissolved in water."
+      },
+      {
+        question: "Which of these is a herb?",
+        options: ["Mango", "Banyan", "Mint", "Neem"],
+        answer: 2,
+        explanation: "Mint is a small plant with a soft stem."
+      },
+      {
+        question: "Which plant needs support to grow upwards?",
+        options: ["Tree", "Climber", "Creeper", "Herb"],
+        answer: 1,
+        explanation: "Climbers have weak stems and need support."
+      },
+      {
+        question: "Animals that mainly eat plants are called:",
+        options: ["Carnivores", "Omnivores", "Herbivores", "Decomposers"],
+        answer: 2,
+        explanation: "Herbivores mainly eat plants."
+      },
+      {
+        question: "Which of these is an invertebrate?",
+        options: ["Dog", "Fish", "Butterfly", "Frog"],
+        answer: 2,
+        explanation: "A butterfly does not have a backbone."
+      },
+      {
+        question: "Which feature helps a cactus reduce water loss?",
+        options: ["Broad leaves", "Spines instead of normal leaves", "Soft stem", "Large flowers"],
+        answer: 1,
+        explanation: "Cactus leaves are modified into spines, which reduce water loss."
+      },
+      {
+        question: "Which action helps conserve biodiversity?",
+        options: ["Destroying forests", "Polluting rivers", "Protecting habitats", "Hunting wild animals"],
+        answer: 2,
+        explanation: "Protecting habitats helps plants and animals survive."
+      }
+    ],
 
-  workedExamples: [
-    {
-      question: "Why does a fish have a streamlined body?",
-      questionOr: "ମାଛର ଶରୀର ସୁଡ଼ୌଳ କାହିଁକି?",
-      solution: "A streamlined body reduces resistance while moving through water. This helps the fish swim more easily.",
-      solutionOr: "ସୁଡ଼ୌଳ ଶରୀର ପାଣିରେ ଗତି କରିବା ସମୟରେ ପ୍ରତିରୋଧ କମାଇଥାଏ। ଏହା ମାଛକୁ ସହଜରେ ପହଁରିବାରେ ସାହାଯ୍ୟ କରେ।"
-    },
-    {
-      question: "A plant has a weak stem and grows along the ground. Which group does it belong to?",
-      questionOr: "ଗୋଟିଏ ଗଛର କାଣ୍ଡ ଦୁର୍ବଳ ଏବଂ ଏହା ଭୂମି ଉପରେ ବଢ଼େ। ଏହା କେଉଁ ଶ୍ରେଣୀର ଉଦ୍ଭିଦ?",
-      solution: "It is a creeper. Pumpkin and watermelon are examples of creepers.",
-      solutionOr: "ଏହା ଏକ ଭୂମିସର୍ପୀ ଉଦ୍ଭିଦ। କଖାରୁ ଓ ତରଭୁଜ ଏହାର ଉଦାହରଣ।"
-    },
-    {
-      question: "Why do camels have broad feet?",
-      questionOr: "ଓଟର ପାଦ ଚଉଡ଼ା କାହିଁକି?",
-      solution: "Broad feet spread the camel's weight over a larger area and help it walk on soft desert sand without sinking easily.",
-      solutionOr: "ଚଉଡ଼ା ପାଦ ଓଟର ଶରୀରର ଓଜନକୁ ଅଧିକ ଅଞ୍ଚଳରେ ବାଣ୍ଟିଦିଏ। ତେଣୁ ଏହା ବାଲିରେ ସହଜରେ ଚାଲିପାରେ।"
-    }
-  ],
+    revisionPoints: [
+      "Biodiversity means the variety of living organisms.",
+      "A habitat is the natural place where an organism lives.",
+      "Terrestrial habitats are land-based; aquatic habitats are water-based.",
+      "Adaptations help organisms survive in their habitats.",
+      "A camel has features suited to desert conditions.",
+      "Fish have gills, fins and streamlined bodies.",
+      "Plants can be grouped as herbs, shrubs, trees, climbers and creepers.",
+      "Herbivores mainly eat plants.",
+      "Carnivores mainly eat other animals.",
+      "Omnivores eat both plants and animals.",
+      "Vertebrates have a backbone; invertebrates do not.",
+      "Biodiversity is important for the balance of nature.",
+      "Protecting forests, rivers and wildlife helps conserve biodiversity."
+    ],
 
-  activities: [
-    {
-      title: "Activity 1: Observe and Group Plants",
-      titleOr: "କାର୍ଯ୍ୟକଳାପ ୧: ଉଦ୍ଭିଦକୁ ଦେଖି ଶ୍ରେଣୀବିଭାଗ କର",
-      materials: "Notebook, pencil and pictures or safe examples of different plants.",
-      materialsOr: "ଖାତା, ପେନ୍ସିଲ୍ ଓ ବିଭିନ୍ନ ଉଦ୍ଭିଦର ଛବି ବା ସୁରକ୍ଷିତ ଉଦାହରଣ।",
-      procedure: [
-        "Observe five different plants near your home or school.",
-        "Look at their height and stem structure.",
-        "Identify whether each is a herb, shrub, tree, climber or creeper.",
-        "Write the names and categories in your notebook."
-      ],
-      procedureOr: [
-        "ଘର ବା ବିଦ୍ୟାଳୟ ପାଖରେ ଥିବା ପାଞ୍ଚଟି ଭିନ୍ନ ଉଦ୍ଭିଦକୁ ଦେଖ।",
-        "ସେମାନଙ୍କର ଉଚ୍ଚତା ଓ କାଣ୍ଡର ଗଠନ ଲକ୍ଷ୍ୟ କର।",
-        "ପ୍ରତ୍ୟେକଟି ଶାକୀୟ, ଗୁଳ୍ମ, ବୃକ୍ଷ, ଆରୋହୀ ବା ଭୂମିସର୍ପୀ କି ନିର୍ଣ୍ଣୟ କର।",
-        "ଉଦ୍ଭିଦର ନାମ ଓ ଶ୍ରେଣୀ ଖାତାରେ ଲେଖ।"
-      ],
-      conclusion: "Plants can be grouped using their size and stem characteristics.",
-      conclusionOr: "ଉଦ୍ଭିଦମାନଙ୍କୁ ସେମାନଙ୍କର ଆକାର ଓ କାଣ୍ଡର ଗୁଣ ଆଧାରରେ ଶ୍ରେଣୀବିଭାଗ କରାଯାଇପାରେ।"
-    },
-    {
-      title: "Activity 2: Compare Animal Habitats",
-      titleOr: "କାର୍ଯ୍ୟକଳାପ ୨: ପ୍ରାଣୀମାନଙ୍କର ବାସସ୍ଥାନ ତୁଳନା କର",
-      materials: "Pictures of a fish, camel, frog and bird; notebook and pencil.",
-      materialsOr: "ମାଛ, ଓଟ, ବେଙ୍ଗ ଓ ପକ୍ଷୀର ଛବି, ଖାତା ଓ ପେନ୍ସିଲ୍।",
-      procedure: [
-        "Observe the pictures of the four animals.",
-        "Identify where each animal lives.",
-        "Note how its body helps it live in that habitat.",
-        "Prepare a table showing the animal, habitat and adaptation."
-      ],
-      procedureOr: [
-        "ଚାରୋଟି ପ୍ରାଣୀର ଛବିକୁ ଭଲଭାବେ ଦେଖ।",
-        "ପ୍ରତ୍ୟେକ ପ୍ରାଣୀ କେଉଁଠାରେ ରହେ ଚିହ୍ନଟ କର।",
-        "ସେମାନଙ୍କର ଶରୀର କିପରି ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ ଲେଖ।",
-        "ପ୍ରାଣୀ, ବାସସ୍ଥାନ ଓ ଅନୁକୂଳନ ଦର୍ଶାଇ ଏକ ସାରଣୀ ପ୍ରସ୍ତୁତ କର।"
-      ],
-      conclusion: "Different animals have different adaptations suited to their habitats.",
-      conclusionOr: "ବିଭିନ୍ନ ପ୍ରାଣୀଙ୍କର ବାସସ୍ଥାନ ଅନୁସାରେ ଭିନ୍ନ ଭିନ୍ନ ଅନୁକୂଳନ ରହିଛି।"
-    }
-  ],
-
-  shortQuestions: [
-    {
-      q: "What is biodiversity?",
-      qOr: "ଜୈବ ବିବିଧତା କ'ଣ?",
-      a: "Biodiversity is the variety of living organisms found in a particular area or on Earth.",
-      aOr: "କୌଣସି ଅଞ୍ଚଳ ବା ପୃଥିବୀରେ ଦେଖାଯାଉଥିବା ବିଭିନ୍ନ ପ୍ରକାରର ଜୀବଙ୍କ ସମୁଦାୟକୁ ଜୈବ ବିବିଧତା କୁହାଯାଏ।"
-    },
-    {
-      q: "What is a habitat?",
-      qOr: "ବାସସ୍ଥାନ କ'ଣ?",
-      a: "A habitat is the natural place where an organism lives.",
-      aOr: "ଯେଉଁ ପ୍ରାକୃତିକ ସ୍ଥାନରେ ଗୋଟିଏ ଜୀବ ରହେ ତାହାକୁ ବାସସ୍ଥାନ କୁହାଯାଏ।"
-    },
-    {
-      q: "What are terrestrial habitats? Give two examples.",
-      qOr: "ସ୍ଥଳଜ ବାସସ୍ଥାନ କ'ଣ? ଦୁଇଟି ଉଦାହରଣ ଦିଅ।",
-      a: "Terrestrial habitats are habitats found on land. Forests and deserts are examples.",
-      aOr: "ସ୍ଥଳଭାଗରେ ଥିବା ବାସସ୍ଥାନକୁ ସ୍ଥଳଜ ବାସସ୍ଥାନ କୁହାଯାଏ। ଜଙ୍ଗଲ ଓ ମରୁଭୂମି ଏହାର ଉଦାହରଣ।"
-    },
-    {
-      q: "What are aquatic habitats?",
-      qOr: "ଜଳଜ ବାସସ୍ଥାନ କ'ଣ?",
-      a: "Aquatic habitats are habitats found in water, such as ponds, rivers and oceans.",
-      aOr: "ଜଳରେ ଥିବା ବାସସ୍ଥାନକୁ ଜଳଜ ବାସସ୍ଥାନ କୁହାଯାଏ। ପୋଖରୀ, ନଦୀ ଓ ମହାସାଗର ଏହାର ଉଦାହରଣ।"
-    },
-    {
-      q: "What is adaptation?",
-      qOr: "ଅନୁକୂଳନ କ'ଣ?",
-      a: "Adaptation is a feature or behaviour that helps an organism survive in its habitat.",
-      aOr: "ଜୀବକୁ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରୁଥିବା ବିଶେଷ ଗୁଣ ବା ଆଚରଣକୁ ଅନୁକୂଳନ କୁହାଯାଏ।"
-    },
-    {
-      q: "What are herbivores? Give two examples.",
-      qOr: "ତୃଣଭୋଜୀ ପ୍ରାଣୀ କାହାକୁ କୁହାଯାଏ? ଦୁଇଟି ଉଦାହରଣ ଦିଅ।",
-      a: "Herbivores are animals that mainly eat plants. Cow and deer are examples.",
-      aOr: "ଯେଉଁ ପ୍ରାଣୀମାନେ ମୁଖ୍ୟତଃ ଉଦ୍ଭିଦ ଖାଆନ୍ତି ସେମାନଙ୍କୁ ତୃଣଭୋଜୀ କୁହାଯାଏ। ଗାଈ ଓ ହରିଣ ଏହାର ଉଦାହରଣ।"
-    },
-    {
-      q: "What is the difference between vertebrates and invertebrates?",
-      qOr: "ମେରୁଦଣ୍ଡୀ ଓ ଅମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀଙ୍କ ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ କ'ଣ?",
-      a: "Vertebrates have a backbone, whereas invertebrates do not have a backbone.",
-      aOr: "ମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀଙ୍କର ମେରୁଦଣ୍ଡ ଥାଏ, କିନ୍ତୁ ଅମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀଙ୍କର ମେରୁଦଣ୍ଡ ନଥାଏ।"
-    }
-  ],
-
-  longQuestions: [
-    {
-      q: "Explain the different types of plants with examples.",
-      qOr: "ବିଭିନ୍ନ ପ୍ରକାରର ଉଦ୍ଭିଦକୁ ଉଦାହରଣ ସହିତ ବ୍ୟାଖ୍ୟା କର।",
-      a: `Plants can be grouped into five common types:
-
-1. Herbs: Small plants with soft stems, such as mint.
-2. Shrubs: Medium-sized plants with woody stems, such as rose.
-3. Trees: Large plants with a strong trunk, such as mango.
-4. Climbers: Weak-stemmed plants that need support, such as pea.
-5. Creepers: Weak-stemmed plants that spread on the ground, such as pumpkin.
-
-These groups are based mainly on the size and structure of plants.`,
-      aOr: `ଉଦ୍ଭିଦମାନଙ୍କୁ ପାଞ୍ଚଟି ସାଧାରଣ ଶ୍ରେଣୀରେ ଭାଗ କରାଯାଏ:
-
-୧. ଶାକୀୟ ଉଦ୍ଭିଦ: ନରମ କାଣ୍ଡ ଥିବା ଛୋଟ ଗଛ, ଯଥା ପୋଦିନା।
-୨. ଗୁଳ୍ମ: କାଠିଆ କାଣ୍ଡ ଥିବା ମଧ୍ୟମ ଗଛ, ଯଥା ଗୋଲାପ।
-୩. ବୃକ୍ଷ: ମଜବୁତ ଗଣ୍ଡି ଥିବା ବଡ଼ ଗଛ, ଯଥା ଆମ୍ବ।
-୪. ଆରୋହୀ ଉଦ୍ଭିଦ: ଆଧାର ଆବଶ୍ୟକ କରୁଥିବା ଦୁର୍ବଳ କାଣ୍ଡଯୁକ୍ତ ଗଛ, ଯଥା ମଟର।
-୫. ଭୂମିସର୍ପୀ ଉଦ୍ଭିଦ: ଭୂମି ଉପରେ ବିସ୍ତାର ହେଉଥିବା ଗଛ, ଯଥା କଖାରୁ।
-
-ଏହି ଶ୍ରେଣୀବିଭାଗ ମୁଖ୍ୟତଃ ଉଦ୍ଭିଦର ଆକାର ଓ ଗଠନ ଆଧାରରେ କରାଯାଏ।`
-    },
-    {
-      q: "Explain how animals adapt to their habitats with three examples.",
-      qOr: "ତିନୋଟି ଉଦାହରଣ ସହିତ ପ୍ରାଣୀମାନେ କିପରି ନିଜ ବାସସ୍ଥାନ ସହିତ ଅନୁକୂଳିତ ହୁଅନ୍ତି ବ୍ୟାଖ୍ୟା କର।",
-      a: `Adaptations help animals survive in their surroundings.
-
-1. Camel: Broad feet help it walk on sand, and long eyelashes protect its eyes.
-2. Fish: Gills help it obtain oxygen from water, and fins help it swim.
-3. Polar bear: Thick fur and body fat help it remain warm in cold regions.
-
-These features help each animal survive in its particular habitat.`,
-      aOr: `ଅନୁକୂଳନ ପ୍ରାଣୀମାନଙ୍କୁ ନିଜ ପରିବେଶରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।
-
-୧. ଓଟ: ଚଉଡ଼ା ପାଦ ବାଲିରେ ଚାଲିବାରେ ଓ ଲମ୍ବା ଆଖିପତା ଆଖିକୁ ସୁରକ୍ଷା ଦେବାରେ ସାହାଯ୍ୟ କରେ।
-୨. ମାଛ: ଗାଲିସି ପାଣିରୁ ଅମ୍ଳଜାନ ନେବାରେ ଓ ଫିନ୍‌ ପହଁରିବାରେ ସାହାଯ୍ୟ କରେ।
-୩. ମେରୁ ଭାଲୁ: ମୋଟା ଲୋମ ଓ ଶରୀରର ଚର୍ବି ଶୀତଳ ଅଞ୍ଚଳରେ ଶରୀରକୁ ଗରମ ରଖେ।
-
-ଏହି ବିଶେଷ ଗୁଣଗୁଡ଼ିକ ପ୍ରାଣୀମାନଙ୍କୁ ନିଜ ନିଜ ବାସସ୍ଥାନରେ ବଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରେ।`
-    },
-    {
-      q: "Why is biodiversity important? Explain any five points.",
-      qOr: "ଜୈବ ବିବିଧତା କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ? ଯେକୌଣସି ପାଞ୍ଚଟି ବିଷୟ ବ୍ୟାଖ୍ୟା କର।",
-      a: `Biodiversity is important for a healthy environment.
-
-1. It provides food.
-2. Green plants release oxygen.
-3. Organisms help maintain soil fertility.
-4. Insects such as bees help in pollination.
-5. Different organisms maintain ecological balance.
-
-We should protect forests, wildlife and natural habitats.`,
-      aOr: `ସୁସ୍ଥ ପରିବେଶ ପାଇଁ ଜୈବ ବିବିଧତା ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ।
-
-୧. ଏହା ଆମକୁ ଖାଦ୍ୟ ଯୋଗାଏ।
-୨. ସବୁଜ ଉଦ୍ଭିଦ ଅମ୍ଳଜାନ ମୁକ୍ତ କରନ୍ତି।
-୩. ଜୀବମାନେ ମାଟିର ଉର୍ବରତା ରକ୍ଷାରେ ସାହାଯ୍ୟ କରନ୍ତି।
-୪. ମହୁମାଛି ପରି କୀଟପତଙ୍ଗ ପରାଗଣରେ ସାହାଯ୍ୟ କରନ୍ତି।
-୫. ବିଭିନ୍ନ ଜୀବ ପରିବେଶର ସନ୍ତୁଳନ ରକ୍ଷା କରନ୍ତି।
-
-ଆମେ ଜଙ୍ଗଲ, ବନ୍ୟଜନ୍ତୁ ଓ ପ୍ରାକୃତିକ ବାସସ୍ଥାନକୁ ସୁରକ୍ଷା କରିବା ଉଚିତ।`
-    }
-  ],
-
-  mcqs: [
-    {
-      question: "What is biodiversity?",
-      options: [
-        "Only different types of rocks",
-        "Variety of living organisms",
-        "Only different types of buildings",
-        "Only water bodies"
-      ],
-      answer: 1,
-      explanation: "Biodiversity means the variety of living organisms."
-    },
-    {
-      question: "Which of these is a shrub?",
-      options: ["Mango", "Rose", "Pumpkin", "Mint"],
-      answer: 1,
-      explanation: "Rose is commonly classified as a shrub."
-    },
-    {
-      question: "Which plant is an example of a creeper?",
-      options: ["Neem", "Rose", "Pumpkin", "Mango"],
-      answer: 2,
-      explanation: "Pumpkin plants spread along the ground."
-    },
-    {
-      question: "Which animal is a herbivore?",
-      options: ["Tiger", "Lion", "Cow", "Eagle"],
-      answer: 2,
-      explanation: "A cow mainly eats plant material."
-    },
-    {
-      question: "Which is an aquatic habitat?",
-      options: ["Desert", "Mountain", "Ocean", "Grassland"],
-      answer: 2,
-      explanation: "An ocean is a water-based habitat."
-    },
-    {
-      question: "What helps a fish breathe in water?",
-      options: ["Lungs", "Gills", "Wings", "Legs"],
-      answer: 1,
-      explanation: "Fish use gills to obtain dissolved oxygen from water."
-    },
-    {
-      question: "Which feature helps a camel walk on sand?",
-      options: ["Wings", "Broad feet", "Gills", "Fins"],
-      answer: 1,
-      explanation: "Broad feet spread its weight over soft sand."
-    },
-    {
-      question: "Animals without a backbone are called:",
-      options: ["Vertebrates", "Invertebrates", "Herbivores", "Carnivores"],
-      answer: 1,
-      explanation: "Invertebrates do not have a backbone."
-    },
-    {
-      question: "Which organism helps in pollination?",
-      options: ["Honeybee", "Camel", "Fish", "Snake"],
-      answer: 0,
-      explanation: "Honeybees transfer pollen between flowers."
-    },
-    {
-      question: "Which of the following is important for protecting biodiversity?",
-      options: [
-        "Destroying forests",
-        "Polluting rivers",
-        "Protecting natural habitats",
-        "Hunting wildlife"
-      ],
-      answer: 2,
-      explanation: "Protecting natural habitats helps conserve living organisms."
-    }
-  ],
-
-  revisionPoints: [
-    "Biodiversity means the variety of living organisms.",
-    "Plants and animals show diversity in size, shape and structure.",
-    "Herbs, shrubs, trees, climbers and creepers are common plant groups.",
-    "Herbivores mainly eat plants.",
-    "Carnivores mainly eat other animals.",
-    "Omnivores eat both plant and animal food.",
-    "A habitat is the natural home of an organism.",
-    "Terrestrial habitats are found on land.",
-    "Aquatic habitats are found in water.",
-    "Adaptations help organisms survive in their habitats.",
-    "Vertebrates have a backbone; invertebrates do not.",
-    "Biodiversity helps maintain ecological balance."
-  ],
-
-  vocabulary: [
-    { en: "Diversity", or: "ବିବିଧତା" },
-    { en: "Biodiversity", or: "ଜୈବ ବିବିଧତା" },
-    { en: "Habitat", or: "ବାସସ୍ଥାନ" },
-    { en: "Adaptation", or: "ଅନୁକୂଳନ" },
-    { en: "Terrestrial", or: "ସ୍ଥଳଜ" },
-    { en: "Aquatic", or: "ଜଳଜ" },
-    { en: "Herbivore", or: "ତୃଣଭୋଜୀ" },
-    { en: "Carnivore", or: "ମାଂସାହାରୀ" },
-    { en: "Omnivore", or: "ସର୍ବଭୋଜୀ" },
-    { en: "Vertebrate", or: "ମେରୁଦଣ୍ଡୀ" },
-    { en: "Invertebrate", or: "ଅମେରୁଦଣ୍ଡୀ" },
-    { en: "Pollination", or: "ପରାଗଣ" },
-    { en: "Ecological balance", or: "ପରିବେଶୀୟ ସନ୍ତୁଳନ" },
-    { en: "Organism", or: "ଜୀବ" }
-  ]
-}
+    vocabulary: [
+      { en: "Diversity", or: "ବିବିଧତା" },
+      { en: "Biodiversity", or: "ଜୈବ ବିବିଧତା" },
+      { en: "Habitat", or: "ବାସସ୍ଥାନ" },
+      { en: "Terrestrial", or: "ସ୍ଥଳଜ" },
+      { en: "Aquatic", or: "ଜଳଜ" },
+      { en: "Adaptation", or: "ଅନୁକୂଳନ" },
+      { en: "Herb", or: "ଶାକୀୟ ଉଦ୍ଭିଦ" },
+      { en: "Shrub", or: "ଗୁଳ୍ମ" },
+      { en: "Tree", or: "ବୃକ୍ଷ" },
+      { en: "Climber", or: "ଆରୋହୀ ଉଦ୍ଭିଦ" },
+      { en: "Creeper", or: "ଭୂମିରେ ବିସ୍ତାରିତ ଉଦ୍ଭିଦ" },
+      { en: "Herbivore", or: "ତୃଣଭୋଜୀ" },
+      { en: "Carnivore", or: "ମାଂସାହାରୀ" },
+      { en: "Omnivore", or: "ସର୍ବଭୋଜୀ" },
+      { en: "Vertebrate", or: "ମେରୁଦଣ୍ଡୀ" },
+      { en: "Invertebrate", or: "ଅମେରୁଦଣ୍ଡୀ" },
+      { en: "Conservation", or: "ସଂରକ୍ଷଣ" }
+    ]
+  }
 
 ];
